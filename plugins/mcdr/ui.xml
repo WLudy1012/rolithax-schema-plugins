@@ -1,0 +1,7 @@
+<panel title="MCDR 文件工作区">
+  <section id="workspace" label="文件">
+    <image id="workspace-icon" label="MCDR 文件工作区图标" asset="mcdr-icon"/>
+    <button id="browse-config" label="浏览配置" action="list-config"/>
+    <button id="browse-plugins" label="浏览插件" action="list-plugins"/>
+  </section>
+</panel>

@@ -1,0 +1,36 @@
+{
+  "id": "rolithax.mcdr-workspace",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "mcdr",
+  "engine": "yaml",
+  "name": "MCDR 文件工作区",
+  "description": "查看 MCDR 配置和插件目录。",
+  "authors": [
+    "Rolithax"
+  ],
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/mcdr",
+  "icon": "mcdr-icon",
+  "assets": [
+    {
+      "id": "mcdr-icon",
+      "path": "assets/icon.png",
+      "mediaType": "image/png",
+      "sha256": "b2217d6cc0fe2d9d3f0299455e117a0edf867bf403696783f9328b60687f68f4",
+      "size": 834
+    }
+  ],
+  "actions": {
+    "list-config": {
+      "kind": "file",
+      "operation": "list",
+      "root": "mcdr-config"
+    },
+    "list-plugins": {
+      "kind": "file",
+      "operation": "list",
+      "root": "mcdr-plugins"
+    }
+  }
+}

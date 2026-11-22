@@ -9,7 +9,7 @@ sdk.source_index(root, check=True)
 count = 0
 for directory in sorted((root / "plugins").iterdir()):
     metadata, _, source = sdk.validate(directory)
-    for log in sorted((directory / "fixtures").iterdir()):
+    for log in sorted((directory / "fixtures").glob("*")):
         if log.suffix not in (".log", ".txt"):
             continue
         version = log.name.removesuffix("-en.log")
@@ -20,6 +20,15 @@ for directory in sorted((root / "plugins").iterdir()):
         count += 1
     sdk.pack(directory, root / "build/plugins" / (metadata["id"] + "-" + metadata["version"] + ".zip"))
     print("OK", metadata["id"])
+
+_, _, mcdr = sdk.validate(root / "plugins/mcdr")
+prepared = sdk.native([
+    {"op": "reload", "source": mcdr, "allowedCommands": ["list-config"]},
+    {"op": "prepareAction", "expectedRevision": 1, "actionId": "list-config", "arguments": {}},
+    {"op": "prepareAction", "expectedRevision": 1, "actionId": "list-plugins", "arguments": {}},
+])
+if prepared[1] != {"kind": "file", "operation": "list", "root": "mcdr-config"} or prepared[2] is not None:
+    raise SystemExit("MCDR directory action or grant differs from its declaration")
 
 lp = root / "plugins/luckperms"
 _, _, source = sdk.validate(lp)
