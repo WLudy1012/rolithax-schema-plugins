@@ -1,24 +1,29 @@
 from pathlib import Path
 import sys
+import json
+import os
+import subprocess
 
 sys.path.insert(0, str(Path(sys.argv[1]).resolve()))
 import rolithax_schema_sdk as sdk
 
 root = Path(__file__).resolve().parents[1]
-sdk.source_index(root, check=True)
+cli = Path(sys.argv[1]).resolve() / "target" / "release" / ("rolithax-schema-sdk.exe" if os.name == "nt" else "rolithax-schema-sdk")
+
+
+def run(*args):
+    return json.loads(subprocess.check_output([cli, *args], encoding="utf-8"))
+
+
+run("source-index", root, "--check")
 count = 0
 for directory in sorted((root / "plugins").iterdir()):
-    metadata, _, source = sdk.validate(directory)
-    for log in sorted((directory / "fixtures").glob("*")):
-        if log.suffix not in (".log", ".txt"):
-            continue
-        version = log.name.removesuffix("-en.log")
-        expected = log.parent / (version + "-expected.json")
-        if not expected.exists():
-            expected = log.parent / "expected.json"
-        sdk.replay(directory, log, expected)
-        count += 1
-    sdk.pack(directory, root / "build/plugins" / (metadata["id"] + "-" + metadata["version"] + ".zip"))
+    metadata = run("validate", directory)
+    if (directory / "fixtures").is_dir():
+        count += len(run("test", directory)["passed"])
+    output = root / "build/plugins" / (metadata["id"] + "-" + metadata["version"] + ".zip")
+    run("pack", directory, output)
+    run("check", output, "--format", "json")
     print("OK", metadata["id"])
 
 _, _, mcdr = sdk.validate(root / "plugins/mcdr")
