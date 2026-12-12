@@ -1,0 +1,7 @@
+{
+  "state": "已监听",
+  "build": "git:BungeeCord-Bootstrap:1.21-R0.1-SNAPSHOT:fixture",
+  "listener": "/0.0.0.0:25565",
+  "query": "/0.0.0.0:25566",
+  "online": "3"
+}

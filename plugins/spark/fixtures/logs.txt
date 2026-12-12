@@ -1,0 +1,7 @@
+[17:30:00] [Server thread/INFO]: [⚡] TPS from last 5s, 10s, 1m, 5m, 15m:
+[17:30:01] [Server thread/INFO]: [⚡]  19.82, 19.77, 19.90, 20.0, 20.0
+[17:30:02] [Server thread/INFO]: [⚡] Tick durations (min/med/95%ile/max ms) from last 10s, 1m:
+[17:30:03] [Server thread/INFO]: [⚡]  12.8/23.2/46.1/71.8;  11.2/21.7/43.3/78.5
+[17:30:04] [Server thread/INFO]: [⚡] CPU usage from last 10s, 1m, 15m:
+[17:30:05] [Server thread/INFO]: [⚡]  37%, 33%, 29%  (system)
+[17:30:06] [Server thread/INFO]: [⚡]  16%, 14%, 11%  (process)

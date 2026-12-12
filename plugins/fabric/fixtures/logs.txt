@@ -1,0 +1,5 @@
+[13:00:00] [main/INFO]: Loading Minecraft 1.21.1 with Fabric Loader 0.16.14
+[13:00:01] [main/INFO]: Loading 4 mods:
+[13:00:02] [Server thread/INFO]: Done (1.234s)! For help, type "help"
+[13:00:03] [Server thread/INFO]: <Alex> Loading 999 mods:
+[13:00:04] [Server thread/INFO]: There are 1 of a max of 20 players online: Alex

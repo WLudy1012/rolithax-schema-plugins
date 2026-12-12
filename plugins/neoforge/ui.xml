@@ -1,0 +1,14 @@
+<panel title="NeoForge 启动诊断">
+  <section id="loader" label="NeoForge">
+    <status id="startup" label="启动状态" field="lifecycle" />
+    <text id="loader-version" label="NeoForge 与 Minecraft" field="loader" />
+  </section>
+  <section id="diagnostics" label="故障诊断">
+    <text id="last-failure" label="最近的 FML 启动错误" field="failure" description="显示错误的首行。完整堆栈可在实例控制台中查看。" />
+  </section>
+  <section id="online" label="在线玩家">
+    <status id="online-summary" label="查询结果" field="player-summary" />
+    <list id="online-names" label="玩家名单" field="players" />
+    <button id="list-button" label="查询在线玩家" action="list-players" tone="primary" />
+  </section>
+</panel>

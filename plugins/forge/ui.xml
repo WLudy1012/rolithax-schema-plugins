@@ -1,0 +1,14 @@
+<panel title="Forge 启动诊断">
+  <section id="loader" label="Forge">
+    <status id="startup" label="启动状态" field="lifecycle" />
+    <text id="loader-version" label="Forge、Minecraft 与 MCP" field="loader" />
+  </section>
+  <section id="diagnostics" label="故障诊断">
+    <text id="crash-id" label="最近的报告 UUID" field="crash-id" description="用于和服务端崩溃报告对应。" />
+  </section>
+  <section id="online" label="在线玩家">
+    <status id="online-summary" label="查询结果" field="player-summary" />
+    <list id="online-names" label="玩家名单" field="players" />
+    <button id="list-button" label="查询在线玩家" action="list-players" tone="primary" />
+  </section>
+</panel>

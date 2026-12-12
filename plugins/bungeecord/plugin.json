@@ -1,0 +1,37 @@
+{
+  "id": "rolithax.bungeecord",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "minecraft",
+  "engine": "yaml",
+  "name": "BungeeCord 代理概览",
+  "description": "查看代理构建号、监听和查询地址，获取代理在线人数。",
+  "authors": [
+    "Rolithax"
+  ],
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/bungeecord",
+  "license": "AGPL-3.0-only",
+  "icon": "panel-icon",
+  "assets": [
+    {
+      "id": "panel-icon",
+      "path": "assets/icon.png",
+      "mediaType": "image/png",
+      "size": 6325,
+      "sha256": "8779b68f6f2d8c4a01b31bebcf26964090867508d1a124a0bd3178caac0ef806"
+    }
+  ],
+  "compatibility": {
+    "platforms": [
+      "BungeeCord"
+    ],
+    "versions": [
+      "1.21-R0.1 格式样本",
+      "master 源码格式"
+    ],
+    "locales": [
+      "en"
+    ],
+    "verification": "upstream-format-fixture"
+  }
+}

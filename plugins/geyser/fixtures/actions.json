@@ -1,0 +1,18 @@
+[
+  {
+    "actionId": "players",
+    "arguments": {},
+    "expected": "geyser list"
+  },
+  {
+    "actionId": "version",
+    "arguments": {},
+    "expected": "geyser version"
+  },
+  {
+    "actionId": "players",
+    "arguments": {},
+    "grant": false,
+    "expected": null
+  }
+]

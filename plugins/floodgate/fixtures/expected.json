@@ -1,0 +1,6 @@
+{
+  "startup": "已完成初始化",
+  "boot-ms": "1,204",
+  "activity": "观察到 Bedrock 玩家断开",
+  "disconnects": ".BedrockQA"
+}

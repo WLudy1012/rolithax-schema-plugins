@@ -1,0 +1,2 @@
+[17:30:00] [Server thread/INFO]: <Alex> Dynmap version: core=99, plugin=99
+[17:30:01] [Server thread/INFO]: <Alex> Full render of 'other' finished.

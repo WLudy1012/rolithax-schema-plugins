@@ -1,0 +1,6 @@
+{
+  "startup": "等待 Floodgate 启动日志",
+  "boot-ms": "等待启动耗时",
+  "activity": "尚未收到登录事件",
+  "disconnects": ""
+}

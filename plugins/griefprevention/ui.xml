@@ -1,0 +1,14 @@
+<panel title="GriefPrevention 领地查询">
+  <section id="health" label="启动">
+    <status id="startup" label="防熊保护状态" field="startup" />
+    <text id="count" label="启动时加载的领地" field="claim-count" />
+    <text id="data-store" label="数据存储" field="storage" />
+  </section>
+  <section id="find-claims" label="玩家领地">
+    <field id="player" label="Java 玩家名" field="player-name" placeholder="例如 Alex" />
+    <button id="query" label="查询领地" action="query-claims" tone="primary" />
+    <text id="quota" label="最近查询的配额信息" field="blocks" />
+    <text id="remaining-quota" label="结算后的可用方块数" field="remaining" />
+    <list id="recent-claims" label="近期已读取的领地行" field="claims" />
+  </section>
+</panel>

@@ -1,0 +1,36 @@
+{
+  "id": "rolithax.vanilla",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "minecraft",
+  "engine": "yaml",
+  "name": "Minecraft Java 原版运维",
+  "description": "查看启动状态、在线玩家、世界难度和已启用的数据包。",
+  "authors": [
+    "Rolithax"
+  ],
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/vanilla",
+  "icon": "panel-icon",
+  "assets": [
+    {
+      "id": "panel-icon",
+      "mediaType": "image/png",
+      "path": "assets/icon.png",
+      "size": 6366,
+      "sha256": "b37f0918ccc208399f04a954fc6a0ce78e357ad62f2ff1a9e5d3b603cd9baebd"
+    }
+  ],
+  "compatibility": {
+    "platforms": [
+      "Minecraft Java Edition"
+    ],
+    "versions": [
+      "1.21.1"
+    ],
+    "locales": [
+      "en"
+    ],
+    "verification": "upstream-format-fixture"
+  }
+}

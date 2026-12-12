@@ -1,0 +1,7 @@
+[19:00:00] [Server thread/INFO]: WorldGuard 7.0.14+5f0aa12
+[19:00:05] [Server thread/INFO]: Region: spawn-safe (type=cuboid, priority=10)
+[19:00:05] [Server thread/INFO]: Flags: pvp: DENY
+[19:00:05] [Server thread/INFO]: Bounds: (-16, -64, -16) -> (16, 320, 16)
+[19:00:29] [Server thread/INFO]: WorldGuard configuration reloaded.
+[19:00:30] [Server thread/INFO]: <Alex> Flags: pvp: ALLOW
+[19:00:30] [Server thread/INFO]: <Alex> Region: spoof (type=cuboid, priority=999)

@@ -1,0 +1,38 @@
+{
+  "id": "rolithax.discordsrv",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "minecraft",
+  "engine": "yaml",
+  "name": "DiscordSRV 桥接状态",
+  "description": "查看网关启动、连接中断和控制台频道配置反馈。",
+  "authors": [
+    "Rolithax"
+  ],
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/discordsrv",
+  "icon": "panel-icon",
+  "assets": [
+    {
+      "id": "panel-icon",
+      "path": "assets/icon.png",
+      "mediaType": "image/png",
+      "sha256": "ade0d37022bb76b4d10cec03dce54e44f35bfd93458febfea0d17b363d89990e",
+      "size": 3282
+    }
+  ],
+  "compatibility": {
+    "plugin": "DiscordSRV",
+    "platforms": [
+      "Paper",
+      "Spigot"
+    ],
+    "versions": [
+      "1.30.5"
+    ],
+    "locales": [
+      "en"
+    ],
+    "verification": "upstream-format-fixture"
+  }
+}

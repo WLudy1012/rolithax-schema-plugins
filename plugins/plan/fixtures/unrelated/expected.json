@@ -1,0 +1,7 @@
+{
+  "plugin": "等待 Plan 启动日志",
+  "database": "等待数据库日志或查询",
+  "queue": "等待查询",
+  "web-status": "等待 Web 服务日志",
+  "web-port": "等待监听端口"
+}

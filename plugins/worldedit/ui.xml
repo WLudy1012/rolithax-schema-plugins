@@ -1,0 +1,14 @@
+<panel title="WorldEdit 版本与蓝图格式">
+  <section id="version-section" label="已安装版本">
+    <status id="version-status" label="WorldEdit" field="version"/>
+    <button id="read-version" label="查询 WorldEdit 版本" action="version"/>
+  </section>
+  <section id="formats-section" label="蓝图格式">
+    <text id="format-help" label="这些别名可用于在游戏内选择蓝图格式。"/>
+    <text id="format-mcedit" label="MCEdit 格式别名" field="mcedit-aliases"/>
+    <text id="format-sponge-v2" label="Sponge V2 格式别名" field="sponge-v2-aliases"/>
+    <text id="format-sponge-v3" label="Sponge V3 格式别名" field="sponge-v3-aliases"/>
+    <text id="format-error-version" label="日志中最近不受支持的蓝图版本" field="format-error"/>
+    <button id="read-formats" label="查询可用格式" action="formats" tone="primary"/>
+  </section>
+</panel>

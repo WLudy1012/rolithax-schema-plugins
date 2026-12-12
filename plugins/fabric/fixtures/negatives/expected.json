@@ -1,0 +1,8 @@
+{
+  "lifecycle": "等待服务端日志",
+  "player-summary": "等待查询",
+  "players": "",
+  "loader": "等待 Fabric 启动信息",
+  "mod-count": "等待读取",
+  "diagnostic": ""
+}

@@ -1,0 +1,2 @@
+[13:00:00] [main/INFO]: Loading Minecraft 1.21.10 with Fabric Loader 0.17.3
+[13:00:01] [main/INFO]: Loading 1 mod:

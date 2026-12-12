@@ -1,0 +1,18 @@
+[
+  {
+    "actionId": "version",
+    "arguments": {},
+    "expected": "worldedit version"
+  },
+  {
+    "actionId": "formats",
+    "arguments": {},
+    "expected": "schematic formats"
+  },
+  {
+    "actionId": "formats",
+    "arguments": {},
+    "grant": false,
+    "expected": null
+  }
+]

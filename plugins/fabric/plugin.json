@@ -1,0 +1,37 @@
+{
+  "id": "rolithax.fabric",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "minecraft",
+  "engine": "yaml",
+  "name": "Fabric 模组启动",
+  "description": "查看 Fabric Loader 及 Minecraft 版本、加载项总数和初始化失败信息。",
+  "authors": [
+    "Rolithax"
+  ],
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/fabric",
+  "icon": "panel-icon",
+  "assets": [
+    {
+      "id": "panel-icon",
+      "mediaType": "image/png",
+      "path": "assets/icon.png",
+      "size": 5288,
+      "sha256": "4976d4a66cd84ffcace2ce724b57cc11ac08defd7627c4119104085b83352853"
+    }
+  ],
+  "compatibility": {
+    "platforms": [
+      "Fabric Loader"
+    ],
+    "versions": [
+      "0.16.14",
+      "0.17.3"
+    ],
+    "locales": [
+      "en"
+    ],
+    "verification": "upstream-format-fixture"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "rolithax.essentialsx",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "minecraft",
+  "engine": "yaml",
+  "name": "EssentialsX 经济与版本",
+  "description": "查询 EssentialsX 版本、经济后端和单个玩家的余额。",
+  "authors": [
+    "Rolithax"
+  ],
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/essentialsx",
+  "icon": "panel-icon",
+  "assets": [
+    {
+      "id": "panel-icon",
+      "path": "assets/icon.png",
+      "mediaType": "image/png",
+      "size": 6090,
+      "sha256": "32365df6bfcc4ad39009fa61cc6fe2728a59efa053a48431063a0db14ae6819a"
+    }
+  ],
+  "compatibility": {
+    "plugin": "EssentialsX",
+    "platforms": [
+      "Paper",
+      "Spigot"
+    ],
+    "versions": [
+      "2.22.0"
+    ],
+    "locales": [
+      "en"
+    ],
+    "verification": "upstream-format-fixture"
+  }
+}

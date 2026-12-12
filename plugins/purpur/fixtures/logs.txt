@@ -1,0 +1,2 @@
+[10:15:00] [Server thread/INFO]: TPS from last 5s, 1m, 5m, 15m: *20.0, 19.82, 19.70, 19.88
+[10:15:01] [Server thread/INFO]: Purpur version: 1.21.11-2568-abc1234 (MC: 1.21.11)

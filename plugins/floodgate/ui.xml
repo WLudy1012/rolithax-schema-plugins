@@ -1,0 +1,10 @@
+<panel title="Floodgate 登录诊断">
+  <section id="boot" label="Floodgate 启动">
+    <status id="ready" label="启动状态" field="startup" />
+    <text id="duration" label="耗时（毫秒）" field="boot-ms" />
+  </section>
+  <section id="logins" label="Bedrock 会话">
+    <status id="last-event" label="最近会话事件" field="activity" />
+    <list id="disconnects" label="最近断开的玩家" field="disconnects" />
+  </section>
+</panel>

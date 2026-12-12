@@ -1,0 +1,2 @@
+[17:30:00] [Server thread/INFO]: <Alex> [⚡]  100%, 100%, 100%  (system)
+[17:30:01] [Server thread/INFO]: CPU usage from last 10s, 1m, 15m:

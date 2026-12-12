@@ -1,0 +1,98 @@
+initial:
+  state: "等待 Geyser 日志"
+  listener: "等待监听"
+  version: "等待查询"
+  players: "等待查询"
+rules:
+  spigot-packet-ready:
+    prefix: "[Geyser-Spigot] Started Geyser on "
+    field: "state"
+    value: "已监听"
+  spigot-listen:
+    prefix: "[Geyser-Spigot] Started Geyser on "
+    field: "listener"
+    capture: "text"
+  spigot-fail:
+    prefix: "[Geyser-Spigot] Failed to start Geyser on "
+    field: "state"
+    value: "启动失败"
+  spigot-stopping:
+    prefix: "[Geyser-Spigot] Shutting down Geyser."
+    field: "state"
+    value: "正在停止"
+  spigot-stopped:
+    prefix: "[Geyser-Spigot] Geyser shutdown successfully."
+    field: "state"
+    value: "已停止"
+  spigot-players:
+    prefix: "[Geyser-Spigot] Online Players "
+    contains: "):"
+    field: "players"
+    capture: "text"
+  spigot-version:
+    prefix: "[Geyser-Spigot] This server is running Geyser version "
+    field: "version"
+    capture: "text"
+  velocity-packet-ready:
+    prefix: "[geyser]: Started Geyser on "
+    field: "state"
+    value: "已监听"
+  velocity-listen:
+    prefix: "[geyser]: Started Geyser on "
+    field: "listener"
+    capture: "text"
+  velocity-fail:
+    prefix: "[geyser]: Failed to start Geyser on "
+    field: "state"
+    value: "启动失败"
+  velocity-stopping:
+    prefix: "[geyser]: Shutting down Geyser."
+    field: "state"
+    value: "正在停止"
+  velocity-stopped:
+    prefix: "[geyser]: Geyser shutdown successfully."
+    field: "state"
+    value: "已停止"
+  velocity-players:
+    prefix: "[geyser]: Online Players "
+    contains: "):"
+    field: "players"
+    capture: "text"
+  velocity-version:
+    prefix: "[geyser]: This server is running Geyser version "
+    field: "version"
+    capture: "text"
+  standalone-packet-ready:
+    prefix: "Started Geyser on "
+    field: "state"
+    value: "已监听"
+  standalone-listen:
+    prefix: "Started Geyser on "
+    field: "listener"
+    capture: "text"
+  standalone-fail:
+    prefix: "Failed to start Geyser on "
+    field: "state"
+    value: "启动失败"
+  standalone-stopping:
+    prefix: "Shutting down Geyser."
+    field: "state"
+    value: "正在停止"
+  standalone-stopped:
+    prefix: "Geyser shutdown successfully."
+    field: "state"
+    value: "已停止"
+  standalone-players:
+    prefix: "Online Players "
+    contains: "):"
+    field: "players"
+    capture: "text"
+  standalone-version:
+    prefix: "This server is running Geyser version "
+    field: "version"
+    capture: "text"
+commands:
+  players:
+    text: "geyser list"
+  version:
+    text: "geyser version"

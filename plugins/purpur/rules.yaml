@@ -1,0 +1,20 @@
+initial:
+  tps: "等待查询"
+  watchdog-version: "尚未收到诊断日志"
+  watchdog-status: "等待监视器日志"
+rules:
+  tps:
+    field: "tps"
+    prefix: "TPS from last 5s, 1m, 5m, 15m: "
+    capture: "text"
+  watchdog-version:
+    field: "watchdog-version"
+    prefix: "Purpur version: "
+    capture: "text"
+  watchdog-status:
+    field: "watchdog-status"
+    prefix: "Purpur version: "
+    value: "收到 Purpur 监视器版本日志"
+commands:
+  query-tps:
+    text: "tps"

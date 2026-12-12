@@ -1,0 +1,5 @@
+{
+  "startup": "等待 Floodgate 启动日志",
+  "activity": "观察到 Bedrock 玩家加入",
+  "disconnects": ""
+}

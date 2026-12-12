@@ -16,7 +16,9 @@ jobs:
         with:
           python-version: '3.13'
       - name: Verify README, metadata and SHA-256
-        run: python tools/check_catalog.py
+        run: |
+          python tools/update_catalog.py --check
+          python tools/check_catalog.py
   native:
     needs: catalogue
     runs-on: ubuntu-latest

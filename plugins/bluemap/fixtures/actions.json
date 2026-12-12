@@ -1,0 +1,11 @@
+[
+  {
+    "actionId": "read-status",
+    "expected": "bluemap"
+  },
+  {
+    "actionId": "read-status",
+    "grant": false,
+    "expected": null
+  }
+]

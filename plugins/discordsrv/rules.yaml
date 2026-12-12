@@ -1,0 +1,48 @@
+initial:
+  gateway: "等待网关日志"
+  forwarding: "等待转发日志"
+  detail: "—"
+rules:
+  login:
+    prefix: "[DiscordSRV] [JDA] Login Successful!"
+    field: "gateway"
+    value: "机器人身份验证通过"
+  transport:
+    prefix: "[DiscordSRV] [JDA] Connected to WebSocket"
+    field: "gateway"
+    value: "WebSocket 已建立"
+  ready:
+    prefix: "[DiscordSRV] [JDA] Finished Loading!"
+    field: "gateway"
+    value: "JDA 初始化完成"
+  login-clears-diagnostic:
+    prefix: "[DiscordSRV] [JDA] Login Successful!"
+    field: "detail"
+    value: "—"
+  setup-failed:
+    prefix: "[DiscordSRV]"
+    field: "gateway"
+    contains: "DiscordSRV could not connect to Discord because:"
+    value: "启动连接失败"
+  dropped:
+    prefix: "[DiscordSRV]"
+    field: "gateway"
+    contains: "DiscordSRV was disconnected from Discord because:"
+    value: "已断开"
+  invalid-token:
+    prefix: "[DiscordSRV]"
+    field: "detail"
+    suffix: " The bot token is invalid"
+    value: "机器人令牌被 Discord 拒绝"
+  forwarding-skipped:
+    prefix: "[DiscordSRV] Console channel ID was invalid, not forwarding console output"
+    field: "forwarding"
+    value: "频道 ID 不可用，控制台未转发"
+  channel-conflict:
+    prefix: "[DiscordSRV] The console channel was assigned to a channel"
+    field: "forwarding"
+    contains: "being used for chat"
+    value: "控制台频道与聊天频道重复"
+commands:
+  read-help:
+    text: "discordsrv help"

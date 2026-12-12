@@ -1,0 +1,66 @@
+initial:
+  load-state: "等待 BlueMap 日志"
+  render-state: "等待查询"
+  last-map: "—"
+  web-state: "等待启动日志"
+rules:
+  loading:
+    prefix: "[BlueMap] Loading..."
+    field: "load-state"
+    value: "正在加载"
+  ready:
+    prefix: "[BlueMap] Loaded!"
+    field: "load-state"
+    value: "已加载"
+  stopped:
+    prefix: "[BlueMap] Saved and stopped!"
+    field: "load-state"
+    value: "已保存并停止"
+  failed:
+    prefix: "[BlueMap] Failed to load!"
+    field: "load-state"
+    value: "加载失败"
+  no-maps:
+    prefix: "[BlueMap] There are no valid maps configured,"
+    field: "load-state"
+    value: "没有有效的地图配置"
+  missing-resources:
+    prefix: "[BlueMap] BlueMap is missing important resources!"
+    field: "load-state"
+    value: "缺少渲染资源"
+  map:
+    prefix: "[BlueMap] Loading map '"
+    field: "last-map"
+    suffix: "'..."
+    capture: "text"
+  web-started:
+    prefix: "[BlueMap] WebServer started."
+    field: "web-state"
+    value: "已启动"
+  web-stopped:
+    prefix: "[BlueMap] Saved and stopped!"
+    field: "web-state"
+    value: "已随插件停止"
+  render-stopped:
+    prefix: "❌ render-threads are stopped"
+    field: "render-state"
+    value: "已停止"
+  render-paused:
+    prefix: "⌛ render-threads are paused"
+    field: "render-state"
+    value: "已暂停"
+  render-idle:
+    prefix: "✔ "
+    field: "render-state"
+    contains: "render-thread"
+    suffix: " idle"
+    value: "空闲"
+  render-running:
+    prefix: "✔ "
+    field: "render-state"
+    contains: "render-thread"
+    suffix: " running"
+    value: "正在渲染"
+commands:
+  read-status:
+    text: "bluemap"

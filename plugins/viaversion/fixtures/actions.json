@@ -1,0 +1,13 @@
+[
+  {
+    "actionId": "players",
+    "arguments": {},
+    "expected": "viaversion list"
+  },
+  {
+    "actionId": "players",
+    "arguments": {},
+    "grant": false,
+    "expected": null
+  }
+]

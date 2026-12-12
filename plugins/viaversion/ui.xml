@@ -1,0 +1,11 @@
+<panel title="ViaVersion 协议检查">
+  <section id="status" label="运行信息">
+    <text id="view-protocol" label="检测到的服务器与协议号" field="protocol"/>
+    <status id="view-state" label="最近状态" field="state"/>
+    <status id="view-translation" label="转换路径诊断" field="translation"/>
+    <list id="view-groups" label="最近的客户端版本分组" field="groups"/>
+  </section>
+  <section id="queries" label="控制台查询">
+    <button id="button-players" label="查询客户端版本分组" action="players"/>
+  </section>
+</panel>

@@ -1,0 +1,38 @@
+{
+  "id": "rolithax.bluemap",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "minecraft",
+  "engine": "yaml",
+  "name": "BlueMap 渲染概览",
+  "description": "查看地图加载、渲染线程和内置 Web 服务状态。",
+  "authors": [
+    "Rolithax"
+  ],
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/bluemap",
+  "icon": "panel-icon",
+  "assets": [
+    {
+      "id": "panel-icon",
+      "path": "assets/icon.png",
+      "mediaType": "image/png",
+      "sha256": "f72deb8c45a4ff2b4f6380f50623299169c5c3d490b919d39360d0c9d3f65088",
+      "size": 4581
+    }
+  ],
+  "compatibility": {
+    "plugin": "BlueMap",
+    "platforms": [
+      "Paper",
+      "Spigot"
+    ],
+    "versions": [
+      "5.31"
+    ],
+    "locales": [
+      "en"
+    ],
+    "verification": "upstream-format-fixture"
+  }
+}

@@ -1,0 +1,11 @@
+<panel title="BlueMap 渲染概览">
+  <section id="status" label="渲染线程" description="查询 BlueMap 当前报告的线程状态。">
+    <status id="thread-status" label="渲染状态" field="render-state"/>
+    <button id="query" label="查询渲染状态" action="read-status" tone="primary"/>
+  </section>
+  <section id="startup" label="启动日志" description="地图名称来自最后一条加载日志。">
+    <status id="plugin-status" label="插件加载" field="load-state"/>
+    <text id="map" label="最近加载的地图" field="last-map"/>
+    <text id="web" label="内置 Web 服务" field="web-state"/>
+  </section>
+</panel>

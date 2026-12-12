@@ -1,0 +1,4 @@
+[11:40:58] [main/INFO]: [Geyser-Spigot] Started Geyser on 127.0.0.1:19132
+[11:41:00] [main/INFO]: This server is running Geyser version 2.9.0-b100 (git-fixture) (Java: 1.21.9, Bedrock: 1.21.90 - 1.21.113)
+[11:41:01] [main/INFO]: Online Players (2): Alex Steve
+[11:41:02] [main/INFO]: <Somebody> Online Players (6): Fake

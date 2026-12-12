@@ -1,0 +1,14 @@
+<panel title="WorldGuard 区域查询">
+  <section id="query" label="指定区域">
+    <field id="world-name" label="世界名称" field="world" placeholder="例如 world"/>
+    <field id="region-id" label="区域 ID" field="region-name" placeholder="例如 spawn-safe"/>
+    <button id="show-region" label="查询区域详情" action="region-info" tone="primary"/>
+  </section>
+  <section id="result" label="最近控制台回显">
+    <text id="region-summary" label="区域、类型与优先级" field="region-result"/>
+    <text id="region-flags" label="本区设置的标志" field="flags"/>
+    <text id="region-bounds" label="边界坐标" field="bounds"/>
+    <status id="version-value" label="WorldGuard 版本" field="version"/>
+    <button id="show-version" label="查询 WorldGuard 版本" action="version"/>
+  </section>
+</panel>

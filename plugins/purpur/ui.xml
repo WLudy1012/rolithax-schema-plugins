@@ -1,0 +1,10 @@
+<panel title="Purpur TPS 与卡顿诊断">
+  <section id="ticks" label="最近的 TPS">
+    <text id="tps-values" label="5 秒 / 1 分钟 / 5 分钟 / 15 分钟" field="tps" />
+    <button id="request-tps" label="查询 TPS" action="query-tps" tone="primary" />
+  </section>
+  <section id="watchdog" label="卡顿诊断">
+    <status id="watchdog-state" label="监视器" field="watchdog-status" />
+    <text id="build" label="监视器报告的版本" field="watchdog-version" />
+  </section>
+</panel>

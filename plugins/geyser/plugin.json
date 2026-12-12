@@ -1,0 +1,38 @@
+{
+  "id": "rolithax.geyser",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "minecraft",
+  "engine": "yaml",
+  "name": "Geyser 基岩版接入",
+  "description": "查看 Geyser 监听状态、Java 与基岩版兼容版本，查询当前会话。",
+  "authors": [
+    "Rolithax"
+  ],
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/geyser",
+  "license": "AGPL-3.0-only",
+  "icon": "panel-icon",
+  "assets": [
+    {
+      "id": "panel-icon",
+      "path": "assets/icon.png",
+      "mediaType": "image/png",
+      "size": 5990,
+      "sha256": "4afaca6fc22bf6bb079f576d6e25c4b5d542af2eb203317c9772be1b1976ae4d"
+    }
+  ],
+  "compatibility": {
+    "platforms": [
+      "Geyser-Spigot",
+      "Geyser-Velocity",
+      "Geyser Standalone"
+    ],
+    "versions": [
+      "2.9 格式样本"
+    ],
+    "locales": [
+      "en"
+    ],
+    "verification": "upstream-format-fixture"
+  }
+}

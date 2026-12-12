@@ -1,0 +1,11 @@
+[
+  {
+    "actionId": "read-tps",
+    "expected": "spark tps"
+  },
+  {
+    "actionId": "read-tps",
+    "grant": false,
+    "expected": null
+  }
+]

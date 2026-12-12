@@ -1,0 +1,4 @@
+[13:00:00] [Server thread/INFO]: <Alex> There are no data packs enabled
+[13:00:01] [Server thread/INFO]: <Alex> Done (1.234s)! For help, type "help"
+[13:00:02] [Server thread/INFO]: There are 2 of a max of 20 players online: Alex
+[13:00:03] [Server thread/INFO]: <Alex> The difficulty is Easy

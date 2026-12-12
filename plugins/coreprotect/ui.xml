@@ -1,0 +1,11 @@
+<panel title="CoreProtect 方块审计">
+  <section id="filter" label="方块日志查询">
+    <text id="limit" label="在本实例各世界查询指定玩家最近 15 分钟的方块记录。"/>
+    <field id="target-player" label="玩家名" field="player-name" placeholder="例如 Alex"/>
+    <button id="query-records" label="查询方块记录" action="lookup" tone="primary"/>
+  </section>
+  <section id="result-section" label="CoreProtect 回显">
+    <status id="query-result" label="最近查询反馈" field="result"/>
+    <list id="block-records" label="最近匹配的方块记录" field="records"/>
+  </section>
+</panel>

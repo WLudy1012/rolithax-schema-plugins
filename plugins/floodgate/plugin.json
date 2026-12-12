@@ -1,0 +1,36 @@
+{
+  "id": "rolithax.floodgate",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "minecraft",
+  "engine": "yaml",
+  "name": "Floodgate 登录诊断",
+  "description": "查看 Bedrock 登录活动、Floodgate 启动耗时和最近断开记录。",
+  "authors": [
+    "Rolithax"
+  ],
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/floodgate",
+  "icon": "panel-icon",
+  "assets": [
+    {
+      "id": "panel-icon",
+      "mediaType": "image/png",
+      "path": "assets/icon.png",
+      "size": 5631,
+      "sha256": "aae7aa47c0596be28f816368e563261c08e7cca28b91fdd5a74f13182b690ec2"
+    }
+  ],
+  "compatibility": {
+    "platforms": [
+      "Floodgate for Bukkit"
+    ],
+    "versions": [
+      "2.2.5-SNAPSHOT"
+    ],
+    "locales": [
+      "en_US"
+    ],
+    "verification": "upstream-format-fixture"
+  }
+}

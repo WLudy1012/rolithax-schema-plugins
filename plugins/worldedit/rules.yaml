@@ -1,0 +1,32 @@
+initial:
+  version: "等待查询"
+  mcedit-aliases: "等待查询"
+  sponge-v2-aliases: "等待查询"
+  sponge-v3-aliases: "等待查询"
+  format-error: ""
+rules:
+  version:
+    prefix: "WorldEdit version "
+    field: "version"
+    capture: "text"
+  mcedit:
+    prefix: "MCEDIT_SCHEMATIC: "
+    field: "mcedit-aliases"
+    capture: "text"
+  sponge-v2:
+    prefix: "SPONGE_V2_SCHEMATIC: "
+    field: "sponge-v2-aliases"
+    capture: "text"
+  sponge-v3:
+    prefix: "SPONGE_V3_SCHEMATIC: "
+    field: "sponge-v3-aliases"
+    capture: "text"
+  unsupported:
+    prefix: "This schematic version is currently not supported. Version: "
+    field: "format-error"
+    capture: "text"
+commands:
+  version:
+    text: "worldedit version"
+  formats:
+    text: "schematic formats"

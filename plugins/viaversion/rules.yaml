@@ -1,0 +1,36 @@
+initial:
+  protocol: "等待 ViaVersion 日志"
+  state: "等待初始化"
+  translation: "暂无转换路径诊断"
+  groups: ""
+rules:
+  detect:
+    prefix: "[ViaVersion] ViaVersion detected server version: "
+    field: "protocol"
+    capture: "text"
+  detected:
+    prefix: "[ViaVersion] ViaVersion detected server version: "
+    field: "state"
+    value: "已检测协议"
+  ready:
+    prefix: "[ViaVersion] Finished mapping loading, shutting down loader executor."
+    field: "state"
+    value: "映射加载完成"
+  missing:
+    prefix: "[ViaVersion] ViaVersion does not have any compatible versions for this server version!"
+    field: "translation"
+    value: "没有可用转换路径"
+  empty:
+    prefix: "No players found!"
+    field: "groups"
+    value: ""
+  groups:
+    prefix: "["
+    contains: "): ["
+    exclude: ">"
+    field: "groups"
+    operation: "append"
+    capture: "text"
+commands:
+  players:
+    text: "viaversion list"

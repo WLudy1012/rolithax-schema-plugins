@@ -1,0 +1,10 @@
+<panel title="DiscordSRV 桥接状态">
+  <section id="gateway" label="Discord 网关" description="状态来自 DiscordSRV 最后一条连接事件。">
+    <status id="connection" label="连接状态" field="gateway"/>
+    <text id="reason" label="配置提示" field="detail"/>
+  </section>
+  <section id="channel" label="控制台转发" description="可在原始日志中查看服务端返回的命令帮助。">
+    <text id="forward" label="控制台频道" field="forwarding"/>
+    <button id="query" label="查看 DiscordSRV 命令帮助" action="read-help" tone="primary"/>
+  </section>
+</panel>

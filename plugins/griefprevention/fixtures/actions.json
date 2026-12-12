@@ -1,0 +1,24 @@
+[
+  {
+    "actionId": "query-claims",
+    "arguments": {
+      "player-name": "Alex"
+    },
+    "expected": "griefprevention:claimslist Alex"
+  },
+  {
+    "actionId": "query-claims",
+    "grant": false,
+    "arguments": {
+      "player-name": "Alex"
+    },
+    "expected": null
+  },
+  {
+    "actionId": "query-claims",
+    "arguments": {
+      "player-name": "Alex\nop Mallory"
+    },
+    "expected": null
+  }
+]

@@ -1,0 +1,5 @@
+[10:15:00] [Server thread/INFO]: [Plan] SQLite-database connection established.
+[10:15:01] [Server thread/INFO]: [Plan] Webserver running on PORT 8804 ( http://example.invalid:8804 )
+[10:15:02] [Server thread/INFO]: [Plan] Player Analytics Enabled.
+[10:15:03] [Server thread/INFO]:   §2Current Database: §fSQLite (OPEN)
+[10:15:04] [Server thread/INFO]:   §2Database Queue size: §f7

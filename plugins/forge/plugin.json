@@ -1,0 +1,36 @@
+{
+  "id": "rolithax.forge",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "minecraft",
+  "engine": "yaml",
+  "name": "Forge 启动诊断",
+  "description": "查看 Forge、Minecraft 和 MCP 版本，记录崩溃报告编号并查询在线玩家。",
+  "authors": [
+    "Rolithax"
+  ],
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/forge",
+  "icon": "panel-icon",
+  "assets": [
+    {
+      "id": "panel-icon",
+      "mediaType": "image/png",
+      "path": "assets/icon.png",
+      "size": 4936,
+      "sha256": "90ffc6bfe403a623076a84c079e407a87f969a7ef3feeae1777e0a9586879108"
+    }
+  ],
+  "compatibility": {
+    "platforms": [
+      "Minecraft Forge"
+    ],
+    "versions": [
+      "47.2.0（MC 1.20.1）"
+    ],
+    "locales": [
+      "en"
+    ],
+    "verification": "upstream-format-fixture"
+  }
+}

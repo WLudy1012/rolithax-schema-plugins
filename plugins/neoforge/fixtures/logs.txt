@@ -1,0 +1,4 @@
+[13:00:00] [modloading-worker-0/INFO]: NeoForge mod loading, version 21.1.210, for MC 1.21.1
+[13:00:01] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[13:00:02] [Server thread/INFO]: Done (1.234s)! For help, type "help"
+[13:00:03] [Server thread/INFO]: There are 1 of a max of 20 players online: Alex

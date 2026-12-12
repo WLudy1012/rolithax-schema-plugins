@@ -1,0 +1,8 @@
+[19:10:00] [Server thread/INFO]: WorldEdit version 7.3.19
+[19:10:03] [Server thread/INFO]: Available clipboard formats (Name: Lookup names)
+[19:10:03] [Server thread/INFO]: MCEDIT_SCHEMATIC: mcedit, mce, schematic
+[19:10:03] [Server thread/INFO]: SPONGE_V2_SCHEMATIC: sponge.2
+[19:10:03] [Server thread/INFO]: SPONGE_V3_SCHEMATIC: sponge.3, sponge, schem
+[19:10:08] [Server thread/INFO]: This schematic version is currently not supported. Version: 5.
+[19:10:20] [Server thread/INFO]: <Alex> WorldEdit version 0.0.0
+[19:10:21] [Server thread/INFO]: <Alex> SPONGE_V3_SCHEMATIC: spoof

@@ -1,0 +1,14 @@
+<panel title="Plan 玩家分析状态">
+  <section id="analytics" label="玩家分析">
+    <status id="plan-ready" label="插件状态" field="plugin" />
+    <button id="info" label="查询 Plan 信息" action="query-info" tone="primary" />
+  </section>
+  <section id="database" label="数据库">
+    <text id="db-state" label="连接状态" field="database" />
+    <text id="db-queue" label="事务队列长度" field="queue" />
+  </section>
+  <section id="web" label="Web 服务">
+    <status id="http-status" label="监听状态" field="web-status" />
+    <text id="http-port" label="端口" field="web-port" />
+  </section>
+</panel>

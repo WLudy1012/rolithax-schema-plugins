@@ -1,0 +1,7 @@
+{
+  "lifecycle": "FML 启动失败",
+  "player-summary": "等待查询",
+  "players": "",
+  "loader": "等待 NeoForge 启动信息",
+  "failure": "net.neoforged.fml.ModLoadingException: Loading errors encountered:"
+}

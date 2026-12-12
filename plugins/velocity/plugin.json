@@ -1,0 +1,37 @@
+{
+  "id": "rolithax.velocity",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "minecraft",
+  "engine": "yaml",
+  "name": "Velocity 代理概览",
+  "description": "查看代理启动、监听地址、后端连接事件和在线总人数。",
+  "authors": [
+    "Rolithax"
+  ],
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/velocity",
+  "license": "AGPL-3.0-only",
+  "icon": "panel-icon",
+  "assets": [
+    {
+      "id": "panel-icon",
+      "path": "assets/icon.png",
+      "mediaType": "image/png",
+      "size": 5428,
+      "sha256": "6fbf9d7b96240811bf74634a5ca3b83183f1935d55851512358f6f2ca1ea8ddb"
+    }
+  ],
+  "compatibility": {
+    "platforms": [
+      "Velocity"
+    ],
+    "versions": [
+      "3.4.0 格式样本",
+      "dev/3.0.0 源码格式"
+    ],
+    "locales": [
+      "en"
+    ],
+    "verification": "upstream-format-fixture"
+  }
+}

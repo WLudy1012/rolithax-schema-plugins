@@ -1,0 +1,6 @@
+{
+  "plugin": "已启用",
+  "web-status": "当前实例禁用 Web 服务",
+  "web-port": "本实例未监听",
+  "database": "SQLite"
+}

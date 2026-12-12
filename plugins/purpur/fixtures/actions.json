@@ -1,0 +1,11 @@
+[
+  {
+    "actionId": "query-tps",
+    "expected": "tps"
+  },
+  {
+    "actionId": "query-tps",
+    "grant": false,
+    "expected": null
+  }
+]

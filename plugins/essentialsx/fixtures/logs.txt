@@ -1,0 +1,5 @@
+[20:32:00] [Server thread/INFO]: EssentialsX version: 2.22.0
+[20:32:00] [Server thread/INFO]: Economy Layer: None
+[20:32:07] [Server thread/INFO]: Balance of Alex: $1,250.50
+[20:32:10] [Server thread/INFO]: <Alex> Balance of Alex: $999,999.00
+[20:32:12] [Server thread/INFO]: <Steve> EssentialsX version: 0.0.0

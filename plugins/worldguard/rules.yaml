@@ -1,0 +1,33 @@
+initial:
+  version: "等待查询"
+  region-result: "等待查询"
+  flags: "等待查询"
+  bounds: "等待查询"
+  world: ""
+  region-name: ""
+rules:
+  version:
+    prefix: "WorldGuard "
+    exclude: "configuration reloaded."
+    field: "version"
+    capture: "text"
+  region:
+    prefix: "Region: "
+    contains: ", priority="
+    field: "region-result"
+    capture: "text"
+  flags:
+    prefix: "Flags: "
+    field: "flags"
+    capture: "text"
+  bounds:
+    prefix: "Bounds: "
+    contains: " -> "
+    field: "bounds"
+    capture: "text"
+commands:
+  version:
+    text: "wg version"
+  region-info:
+    text: "region info -u -w {world} {region-name}"
+    inputs: "world:token,region-name:token"

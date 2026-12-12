@@ -1,0 +1,6 @@
+[10:15:00] [Server thread/INFO]: [GriefPrevention] 28 total claims loaded.
+[10:15:01] [Server thread/INFO]: [GriefPrevention] Finished loading data (File Mode).
+[10:15:02] [Server thread/INFO]: [GriefPrevention] Boot finished.
+[10:15:03] [Server thread/INFO]: 500 blocks from play + 100 bonus = 600 total.
+[10:15:04] [Server thread/INFO]: world: x120, z-48 (-60 blocks)
+[10:15:05] [Server thread/INFO]:  = 540 blocks left to spend

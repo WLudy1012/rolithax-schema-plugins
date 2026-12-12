@@ -1,0 +1,53 @@
+initial:
+  plugin: "等待 Plan 启动日志"
+  database: "等待数据库日志或查询"
+  queue: "等待查询"
+  web-status: "等待 Web 服务日志"
+  web-port: "等待监听端口"
+rules:
+  ready:
+    field: "plugin"
+    prefix: "[Plan] Player Analytics Enabled."
+    value: "已启用"
+  disabled:
+    field: "web-status"
+    prefix: "[Plan] WebServer was not initialized. (WebServer.DisableWebServer: true)"
+    value: "当前实例禁用 Web 服务"
+  proxy-disabled:
+    field: "web-status"
+    prefix: "[Plan] Disabling Webserver on this server - "
+    value: "由代理端提供 Web 服务"
+  disabled-port:
+    field: "web-port"
+    prefix: "[Plan] WebServer was not initialized. (WebServer.DisableWebServer: true)"
+    value: "本实例未监听"
+  proxy-port:
+    field: "web-port"
+    prefix: "[Plan] Disabling Webserver on this server - "
+    value: "本实例未监听"
+  web-listening:
+    field: "web-status"
+    prefix: "[Plan] Webserver running on PORT "
+    contains: " ( "
+    value: "已开始监听"
+  web-port:
+    field: "web-port"
+    prefix: "[Plan] Webserver running on PORT "
+    contains: " ( "
+    capture: "number"
+  startup-database:
+    field: "database"
+    prefix: "[Plan] "
+    suffix: "-database connection established."
+    capture: "text"
+  database:
+    field: "database"
+    prefix: "Current Database: "
+    capture: "text"
+  database-queue:
+    field: "queue"
+    prefix: "Database Queue size: "
+    capture: "number"
+commands:
+  query-info:
+    text: "plan info"

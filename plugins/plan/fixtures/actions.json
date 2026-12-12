@@ -1,0 +1,11 @@
+[
+  {
+    "actionId": "query-info",
+    "expected": "plan info"
+  },
+  {
+    "actionId": "query-info",
+    "grant": false,
+    "expected": null
+  }
+]

@@ -1,0 +1,17 @@
+<panel title="Minecraft Java 原版运维">
+  <section id="instance" label="服务端">
+    <status id="server-status" label="启动状态" field="lifecycle" />
+    <metric id="game-version" label="游戏版本" field="version" />
+  </section>
+  <section id="world" label="世界">
+    <text id="difficulty" label="当前难度" field="difficulty" />
+    <button id="get-difficulty" label="查询难度" action="query-difficulty" tone="primary" />
+    <text id="active-packs" label="已启用的数据包" field="data-packs" />
+    <button id="get-packs" label="查询已启用的数据包" action="list-enabled-packs" tone="primary" />
+  </section>
+  <section id="online" label="在线玩家">
+    <status id="online-summary" label="查询结果" field="player-summary" />
+    <list id="online-names" label="玩家名单" field="players" />
+    <button id="list-button" label="查询在线玩家" action="list-players" tone="primary" />
+  </section>
+</panel>

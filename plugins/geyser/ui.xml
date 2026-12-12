@@ -1,0 +1,12 @@
+<panel title="Geyser 基岩版接入">
+  <section id="status" label="运行信息">
+    <status id="view-state" label="最近状态" field="state"/>
+    <text id="view-listener" label="最近监听地址或端口" field="listener"/>
+    <text id="view-version" label="Geyser 与游戏版本" field="version"/>
+    <text id="view-players" label="基岩版会话（人数）：玩家" field="players"/>
+  </section>
+  <section id="queries" label="控制台查询">
+    <button id="button-players" label="查询基岩版会话" action="players"/>
+    <button id="button-version" label="查询版本及更新" action="version"/>
+  </section>
+</panel>

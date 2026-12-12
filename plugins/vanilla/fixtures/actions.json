@@ -1,0 +1,30 @@
+[
+  {
+    "actionId": "list-players",
+    "arguments": {},
+    "expected": "list"
+  },
+  {
+    "actionId": "query-difficulty",
+    "arguments": {},
+    "expected": "difficulty"
+  },
+  {
+    "actionId": "list-enabled-packs",
+    "arguments": {},
+    "expected": "datapack list enabled"
+  },
+  {
+    "actionId": "list-players",
+    "arguments": {},
+    "grant": false,
+    "expected": null
+  },
+  {
+    "actionId": "list-players",
+    "arguments": {
+      "unexpected": "world"
+    },
+    "expected": null
+  }
+]

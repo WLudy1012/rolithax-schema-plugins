@@ -1,0 +1,15 @@
+<panel title="Fabric 模组启动">
+  <section id="loader" label="Loader">
+    <status id="startup-phase" label="启动状态" field="lifecycle" />
+    <text id="loader-version" label="Minecraft 与 Fabric Loader" field="loader" />
+    <metric id="loaded-count" label="加载项总数" field="mod-count" description="包含由 Loader 列出的内置项与嵌套依赖。" />
+  </section>
+  <section id="errors" label="启动诊断">
+    <list id="diagnostics" label="最近的初始化错误" field="diagnostic" />
+  </section>
+  <section id="online" label="在线玩家">
+    <status id="online-summary" label="查询结果" field="player-summary" />
+    <list id="online-names" label="玩家名单" field="players" />
+    <button id="list-button" label="查询在线玩家" action="list-players" tone="primary" />
+  </section>
+</panel>

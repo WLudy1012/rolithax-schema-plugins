@@ -1,0 +1,2 @@
+[17:30:00] [Server thread/ERROR]: [DiscordSRV]  DiscordSRV could not connect to Discord because:
+[17:30:01] [Server thread/ERROR]: [DiscordSRV]  The bot token is invalid

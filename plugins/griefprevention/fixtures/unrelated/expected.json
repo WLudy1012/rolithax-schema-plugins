@@ -1,0 +1,9 @@
+{
+  "startup": "等待 GriefPrevention 启动日志",
+  "claim-count": "等待读取领地数据",
+  "storage": "等待加载数据",
+  "blocks": "等待查询",
+  "claims": "",
+  "player-name": "",
+  "remaining": "等待查询"
+}

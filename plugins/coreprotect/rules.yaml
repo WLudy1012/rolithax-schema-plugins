@@ -1,0 +1,45 @@
+initial:
+  result: "等待查询"
+  records: ""
+  player-name: ""
+rules:
+  found:
+    prefix: "----- CoreProtect | "
+    suffix: "Lookup Results -----"
+    field: "result"
+    value: "找到记录"
+  placed:
+    contains: "/m ago + "
+    suffix: "."
+    exclude: "<"
+    field: "records"
+    capture: "text"
+    operation: "append"
+  broken:
+    contains: "/m ago - "
+    suffix: "."
+    exclude: "<"
+    field: "records"
+    capture: "text"
+    operation: "append"
+  searching:
+    prefix: "CoreProtect - Lookup searching. Please wait..."
+    field: "result"
+    value: "查询中"
+  not-found:
+    prefix: "CoreProtect - User "
+    suffix: " not found."
+    field: "result"
+    value: "数据库中找不到该玩家"
+  no-results:
+    prefix: "CoreProtect - No results found."
+    field: "result"
+    value: "未找到记录"
+  busy:
+    prefix: "CoreProtect - Database busy. Please try again later."
+    field: "result"
+    value: "数据库繁忙"
+commands:
+  lookup:
+    text: "co lookup u: {player-name} t:15m a:block"
+    inputs: "player-name:player"

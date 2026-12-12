@@ -1,0 +1,6 @@
+{
+  "status": "全量渲染中",
+  "event": "map 'surface' of 'world' in progress - 100 tiles rendered (10.22 msec/tile, 9.31 msec per render)",
+  "version": "core=3.7-beta-10, plugin=3.7-beta-10",
+  "cache": "92.14%"
+}

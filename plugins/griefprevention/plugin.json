@@ -1,0 +1,36 @@
+{
+  "id": "rolithax.griefprevention",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "minecraft",
+  "engine": "yaml",
+  "name": "GriefPrevention 领地查询",
+  "description": "查看启动时加载的领地数量，并通过控制台查询指定玩家的领地和方块配额。",
+  "authors": [
+    "Rolithax"
+  ],
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/griefprevention",
+  "icon": "panel-icon",
+  "assets": [
+    {
+      "id": "panel-icon",
+      "mediaType": "image/png",
+      "path": "assets/icon.png",
+      "size": 4272,
+      "sha256": "431d4390617cb84817697c9002a9b7e22c2e1232630606589026ee8feb557827"
+    }
+  ],
+  "compatibility": {
+    "platforms": [
+      "GriefPrevention for Bukkit"
+    ],
+    "versions": [
+      "16.18.4"
+    ],
+    "locales": [
+      "en"
+    ],
+    "verification": "upstream-format-fixture"
+  }
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "actionId": "read-help",
+    "expected": "discordsrv help"
+  },
+  {
+    "actionId": "read-help",
+    "grant": false,
+    "expected": null
+  }
+]

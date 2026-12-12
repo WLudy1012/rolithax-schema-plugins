@@ -1,0 +1,2 @@
+[17:30:00] [Server thread/INFO]: ✔ 1 render-thread is idle
+[17:30:01] [Server thread/INFO]: ⌛ render-threads are paused

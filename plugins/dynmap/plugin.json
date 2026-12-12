@@ -1,0 +1,38 @@
+{
+  "id": "rolithax.dynmap",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "minecraft",
+  "engine": "yaml",
+  "name": "Dynmap 图块渲染",
+  "description": "查看最近一次地图渲染事件，查询插件版本和缓存统计。",
+  "authors": [
+    "Rolithax"
+  ],
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/dynmap",
+  "icon": "panel-icon",
+  "assets": [
+    {
+      "id": "panel-icon",
+      "path": "assets/icon.png",
+      "mediaType": "image/png",
+      "sha256": "e5426411d154e67a6c29a992745dc0921f2898860c7d81ae21d58d88d7b46fe7",
+      "size": 3850
+    }
+  ],
+  "compatibility": {
+    "plugin": "Dynmap",
+    "platforms": [
+      "Paper",
+      "Spigot"
+    ],
+    "versions": [
+      "3.7-beta-10"
+    ],
+    "locales": [
+      "en"
+    ],
+    "verification": "upstream-format-fixture"
+  }
+}

@@ -1,0 +1,8 @@
+[21:10:00] [Server thread/INFO]: CoreProtect - User "Unknown" not found.
+[21:11:05] [Server thread/INFO]: CoreProtect - No results found.
+[21:12:00] [Server thread/INFO]: CoreProtect - Database busy. Please try again later.
+[21:13:05] [Server thread/INFO]: CoreProtect - Lookup searching. Please wait...
+[21:13:05] [Server thread/INFO]: ----- CoreProtect | Lookup Results -----
+[21:13:05] [Server thread/INFO]: 0.12/m ago + Alex placed stone.
+[21:13:05] [Server thread/INFO]: 1.51/m ago - Alex broke oak_planks.
+[21:15:00] [Server thread/INFO]: <Alex> 0.01/m ago - Alex broke bedrock.

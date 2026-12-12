@@ -1,0 +1,33 @@
+initial:
+  startup: "等待 Floodgate 启动日志"
+  boot-ms: "等待启动耗时"
+  activity: "尚未收到登录事件"
+  disconnects: ""
+rules:
+  booted:
+    field: "startup"
+    prefix: "[floodgate] Took "
+    suffix: "ms to boot Floodgate"
+    value: "已完成初始化"
+  boot-ms:
+    field: "boot-ms"
+    prefix: "[floodgate] Took "
+    suffix: "ms to boot Floodgate"
+    capture: "text"
+  login:
+    field: "activity"
+    prefix: "[floodgate] Floodgate player logged in as "
+    suffix: ")"
+    contains: " joined (UUID: "
+    value: "观察到 Bedrock 玩家加入"
+  disconnect:
+    field: "activity"
+    prefix: "[floodgate] Floodgate player logged in as "
+    suffix: " disconnected"
+    value: "观察到 Bedrock 玩家断开"
+  disconnect-name:
+    field: "disconnects"
+    prefix: "[floodgate] Floodgate player logged in as "
+    suffix: " disconnected"
+    capture: "text"
+    operation: "append"

@@ -1,0 +1,38 @@
+{
+  "id": "rolithax.worldguard",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "minecraft",
+  "engine": "yaml",
+  "name": "WorldGuard 区域查询",
+  "description": "按世界和区域 ID 查询优先级、设定的标志与坐标边界。",
+  "authors": [
+    "Rolithax"
+  ],
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/worldguard",
+  "icon": "panel-icon",
+  "assets": [
+    {
+      "id": "panel-icon",
+      "path": "assets/icon.png",
+      "mediaType": "image/png",
+      "size": 6458,
+      "sha256": "8194de9dd73d1316cbc8605f1bda730938503ec10223000ed0e4e5a2d0ed18d8"
+    }
+  ],
+  "compatibility": {
+    "plugin": "WorldGuard",
+    "platforms": [
+      "Paper",
+      "Spigot"
+    ],
+    "versions": [
+      "7.0.14"
+    ],
+    "locales": [
+      "en"
+    ],
+    "verification": "upstream-format-fixture"
+  }
+}

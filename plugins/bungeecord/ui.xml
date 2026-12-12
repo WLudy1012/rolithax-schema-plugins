@@ -1,0 +1,12 @@
+<panel title="BungeeCord 代理概览">
+  <section id="status" label="运行信息">
+    <status id="view-state" label="最近状态" field="state"/>
+    <text id="view-build" label="启动构建号" field="build"/>
+    <text id="view-listener" label="最近 TCP 监听" field="listener"/>
+    <text id="view-query" label="最近 UDP 查询监听" field="query"/>
+    <metric id="view-online" label="代理在线总人数" field="online"/>
+  </section>
+  <section id="queries" label="控制台查询">
+    <button id="button-players" label="查询代理在线人数" action="players"/>
+  </section>
+</panel>

@@ -1,0 +1,3 @@
+[10:15:00] [Server thread/INFO]: <Alex> TPS from last 5s, 1m, 5m, 15m: 0, 0, 0, 0
+[10:15:01] [Server thread/INFO]: <Alex> Purpur version: fake
+[10:15:02] [Server thread/INFO]: TPS from last 1m, 5m, 15m: 20.0, 20.0, 20.0

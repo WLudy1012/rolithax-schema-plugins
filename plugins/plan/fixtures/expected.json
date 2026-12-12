@@ -1,0 +1,7 @@
+{
+  "plugin": "已启用",
+  "database": "SQLite (OPEN)",
+  "queue": "7",
+  "web-status": "已开始监听",
+  "web-port": "8804"
+}

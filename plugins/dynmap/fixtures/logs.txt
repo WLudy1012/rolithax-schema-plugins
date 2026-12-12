@@ -1,0 +1,5 @@
+[17:30:00] [Server thread/INFO]: Full render starting on world 'world'...
+[17:30:01] [Server thread/INFO]: Full render of map 'surface' of 'world' in progress - 100 tiles rendered (10.22 msec/tile, 9.31 msec per render)
+[17:30:02] [Server thread/INFO]: Tile Render Statistics:
+[17:30:03] [Server thread/INFO]:   Cache hit rate: 92.14%
+[17:30:04] [Server thread/INFO]: Dynmap version: core=3.7-beta-10, plugin=3.7-beta-10

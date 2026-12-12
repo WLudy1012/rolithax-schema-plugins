@@ -1,0 +1,2 @@
+Total players online: 0
+Closing pending connections

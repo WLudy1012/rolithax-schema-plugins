@@ -1,0 +1,7 @@
+{
+  "state": "已监听",
+  "version": "3.4.0-SNAPSHOT (git-fixture)",
+  "listener": "/[0:0:0:0:0:0:0:0]:25577",
+  "online": "1",
+  "backend": "Alex -> lobby"
+}

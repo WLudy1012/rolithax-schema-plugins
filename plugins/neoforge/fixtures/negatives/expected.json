@@ -1,0 +1,7 @@
+{
+  "lifecycle": "等待服务端日志",
+  "player-summary": "等待查询",
+  "players": "",
+  "loader": "等待 NeoForge 启动信息",
+  "failure": "未看到 FML 错误"
+}

@@ -17,10 +17,42 @@ def run(*args):
 
 run("source-index", root, "--check")
 count = 0
+actions = 0
+features = set(run("doctor").get("features", []))
 for directory in sorted((root / "plugins").iterdir()):
     metadata = run("validate", directory)
     if (directory / "fixtures").is_dir():
-        count += len(run("test", directory)["passed"])
+        tested = run("test", directory)
+        count += len(tested["passed"])
+        cases = directory / "fixtures/actions.json"
+        if cases.is_file():
+            if "actions" in tested:
+                actions += tested["actions"]
+            else:
+                # Use the same native action protocol when the pinned SDK predates test-actions.
+                _, _, source = sdk.validate(directory)
+                for case in json.loads(cases.read_text(encoding="utf-8")):
+                    action = case["actionId"]
+                    if action in metadata.get("actions", {}):
+                        operation = "prepareAction"
+                    elif action in metadata["commands"]:
+                        operation = "command"
+                    else:
+                        raise SystemExit(f"{directory.name}: unknown action {action}")
+                    snapshot, result = sdk.native([
+                        {"op": "reload", "source": source, "allowedCommands": [action] if case.get("grant", True) else []},
+                        {"op": operation, "actionId": action, "expectedRevision": 1, "arguments": case.get("arguments", {})},
+                    ])
+                    if snapshot["packageRevision"] != 1 or result != case["expected"]:
+                        raise SystemExit(f"{directory.name}: action fixture failed: {case}")
+                    actions += 1
+    raw = directory / "samples/raw-console.log"
+    if "logs.extended-headers" in features and raw.is_file():
+        expected = raw.with_name("raw-console-expected.json")
+        if not expected.is_file():
+            expected = directory / "fixtures/expected.json"
+        run("replay", directory, raw, expected)
+        count += 1
     output = root / "build/plugins" / (metadata["id"] + "-" + metadata["version"] + ".zip")
     run("pack", directory, output)
     run("check", output, "--format", "json")
@@ -64,4 +96,4 @@ for action in ("pause", "continue"):
     ])[-1]
     if result != "chunky " + action + " world_nether":
         raise SystemExit("Chunky action lost its explicit world")
-print(f"Verified {count} fixtures, command injection rejection and unrelated chat")
+print(f"Verified {count} log fixtures, {actions} action assertions, command injection rejection and unrelated chat")

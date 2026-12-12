@@ -1,0 +1,31 @@
+[
+  {
+    "actionId": "lookup",
+    "arguments": {
+      "player-name": "Alex"
+    },
+    "expected": "co lookup u: Alex t:15m a:block"
+  },
+  {
+    "actionId": "lookup",
+    "arguments": {
+      "player-name": "Alex"
+    },
+    "grant": false,
+    "expected": null
+  },
+  {
+    "actionId": "lookup",
+    "arguments": {
+      "player-name": "#global"
+    },
+    "expected": null
+  },
+  {
+    "actionId": "lookup",
+    "arguments": {
+      "player-name": "Alex;stop"
+    },
+    "expected": null
+  }
+]

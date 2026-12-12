@@ -1,0 +1,38 @@
+{
+  "id": "rolithax.spark",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "minecraft",
+  "engine": "yaml",
+  "name": "spark 负载诊断",
+  "description": "查询服务端 tick 采样和系统、进程的 CPU 使用率。",
+  "authors": [
+    "Rolithax"
+  ],
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/spark",
+  "icon": "panel-icon",
+  "assets": [
+    {
+      "id": "panel-icon",
+      "path": "assets/icon.png",
+      "mediaType": "image/png",
+      "sha256": "93c7e50b66103745cee8121841cd278a60ad42db9e4565444830e7859fcfd34b",
+      "size": 3317
+    }
+  ],
+  "compatibility": {
+    "plugin": "spark",
+    "platforms": [
+      "Paper",
+      "Spigot"
+    ],
+    "versions": [
+      "1.10"
+    ],
+    "locales": [
+      "en"
+    ],
+    "verification": "upstream-format-fixture"
+  }
+}

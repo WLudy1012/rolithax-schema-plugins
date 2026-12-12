@@ -1,0 +1,37 @@
+{
+  "id": "rolithax.viaversion",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "minecraft",
+  "engine": "yaml",
+  "name": "ViaVersion 协议检查",
+  "description": "显示检测到的游戏协议与最近的在线客户端版本分组。",
+  "authors": [
+    "Rolithax"
+  ],
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/viaversion",
+  "license": "AGPL-3.0-only",
+  "icon": "panel-icon",
+  "assets": [
+    {
+      "id": "panel-icon",
+      "path": "assets/icon.png",
+      "mediaType": "image/png",
+      "size": 5343,
+      "sha256": "47962f3298cc15068a2a7320049fbff93425868e2479571ce7e5bb0d42058697"
+    }
+  ],
+  "compatibility": {
+    "platforms": [
+      "Paper",
+      "Spigot"
+    ],
+    "versions": [
+      "5.12.3-SNAPSHOT 源码格式"
+    ],
+    "locales": [
+      "en"
+    ],
+    "verification": "upstream-format-fixture"
+  }
+}

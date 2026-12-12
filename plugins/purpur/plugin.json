@@ -1,0 +1,36 @@
+{
+  "id": "rolithax.purpur",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "minecraft",
+  "engine": "yaml",
+  "name": "Purpur TPS 与卡顿诊断",
+  "description": "查询 5 秒、1 分钟、5 分钟及 15 分钟 TPS，查看监视器记录的 Purpur 版本。",
+  "authors": [
+    "Rolithax"
+  ],
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/purpur",
+  "icon": "panel-icon",
+  "assets": [
+    {
+      "id": "panel-icon",
+      "mediaType": "image/png",
+      "path": "assets/icon.png",
+      "size": 4575,
+      "sha256": "5cee5d097c6695178bed5a55d76aaf68e3ab0c3618695852201cfe6f4ece32e7"
+    }
+  ],
+  "compatibility": {
+    "platforms": [
+      "Purpur"
+    ],
+    "versions": [
+      "1.21.11"
+    ],
+    "locales": [
+      "en"
+    ],
+    "verification": "upstream-format-fixture"
+  }
+}

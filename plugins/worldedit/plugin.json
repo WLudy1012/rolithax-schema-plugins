@@ -1,0 +1,38 @@
+{
+  "id": "rolithax.worldedit",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "minecraft",
+  "engine": "yaml",
+  "name": "WorldEdit 版本与蓝图格式",
+  "description": "查看 WorldEdit 版本、支持的蓝图格式及加载错误。",
+  "authors": [
+    "Rolithax"
+  ],
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/worldedit",
+  "icon": "panel-icon",
+  "assets": [
+    {
+      "id": "panel-icon",
+      "path": "assets/icon.png",
+      "mediaType": "image/png",
+      "size": 7577,
+      "sha256": "a3b30eb59715b0f7997521bbb9ab1a4a66f7257ecbd3428e02717058ad7a3c81"
+    }
+  ],
+  "compatibility": {
+    "plugin": "WorldEdit",
+    "platforms": [
+      "Paper",
+      "Spigot"
+    ],
+    "versions": [
+      "7.3.19"
+    ],
+    "locales": [
+      "en"
+    ],
+    "verification": "upstream-format-fixture"
+  }
+}

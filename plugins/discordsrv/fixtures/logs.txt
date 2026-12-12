@@ -1,0 +1,4 @@
+[17:30:00] [Server thread/INFO]: [DiscordSRV] [JDA] Login Successful!
+[17:30:01] [Server thread/INFO]: [DiscordSRV] [JDA] Connected to WebSocket
+[17:30:02] [Server thread/INFO]: [DiscordSRV] [JDA] Finished Loading!
+[17:30:03] [Server thread/INFO]: [DiscordSRV] Console channel ID was invalid, not forwarding console output

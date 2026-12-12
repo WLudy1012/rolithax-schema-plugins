@@ -1,0 +1,204 @@
+initial:
+  status: "等待渲染日志"
+  event: "—"
+  version: "等待查询"
+  cache: "等待查询"
+rules:
+  version:
+    prefix: "Dynmap version: "
+    field: "version"
+    contains: "core="
+    capture: "text"
+  cache-rate:
+    prefix: "Cache hit rate: "
+    field: "cache"
+    capture: "text"
+  indented-cache-rate:
+    prefix: "  Cache hit rate: "
+    field: "cache"
+    capture: "text"
+  full-start:
+    prefix: "Full render starting on world '"
+    field: "status"
+    value: "开始全量渲染"
+    suffix: "'..."
+  full-start-detail:
+    prefix: "Full render starting on world '"
+    field: "event"
+    capture: "text"
+    suffix: "'..."
+  tagged-full-start:
+    prefix: "[dynmap] Full render starting on world '"
+    field: "status"
+    value: "开始全量渲染"
+    suffix: "'..."
+  tagged-full-start-detail:
+    prefix: "[dynmap] Full render starting on world '"
+    field: "event"
+    capture: "text"
+    suffix: "'..."
+  update-start:
+    prefix: "Update render starting on world '"
+    field: "status"
+    value: "开始增量渲染"
+    suffix: "'..."
+  update-start-detail:
+    prefix: "Update render starting on world '"
+    field: "event"
+    capture: "text"
+    suffix: "'..."
+  tagged-update-start:
+    prefix: "[dynmap] Update render starting on world '"
+    field: "status"
+    value: "开始增量渲染"
+    suffix: "'..."
+  tagged-update-start-detail:
+    prefix: "[dynmap] Update render starting on world '"
+    field: "event"
+    capture: "text"
+    suffix: "'..."
+  resume:
+    prefix: "Resumed render starting on world '"
+    field: "status"
+    value: "恢复渲染"
+    suffix: "'..."
+  resume-detail:
+    prefix: "Resumed render starting on world '"
+    field: "event"
+    capture: "text"
+    suffix: "'..."
+  tagged-resume:
+    prefix: "[dynmap] Resumed render starting on world '"
+    field: "status"
+    value: "恢复渲染"
+    suffix: "'..."
+  tagged-resume-detail:
+    prefix: "[dynmap] Resumed render starting on world '"
+    field: "event"
+    capture: "text"
+    suffix: "'..."
+  full-progress:
+    prefix: "Full render of "
+    field: "status"
+    value: "全量渲染中"
+    contains: " in progress - "
+  full-progress-detail:
+    prefix: "Full render of "
+    field: "event"
+    capture: "text"
+    contains: " in progress - "
+  tagged-full-progress:
+    prefix: "[dynmap] Full render of "
+    field: "status"
+    value: "全量渲染中"
+    contains: " in progress - "
+  tagged-full-progress-detail:
+    prefix: "[dynmap] Full render of "
+    field: "event"
+    capture: "text"
+    contains: " in progress - "
+  radius-progress:
+    prefix: "Radius render of "
+    field: "status"
+    value: "半径渲染中"
+    contains: " in progress - "
+  radius-progress-detail:
+    prefix: "Radius render of "
+    field: "event"
+    capture: "text"
+    contains: " in progress - "
+  tagged-radius-progress:
+    prefix: "[dynmap] Radius render of "
+    field: "status"
+    value: "半径渲染中"
+    contains: " in progress - "
+  tagged-radius-progress-detail:
+    prefix: "[dynmap] Radius render of "
+    field: "event"
+    capture: "text"
+    contains: " in progress - "
+  update-progress:
+    prefix: "Update render of "
+    field: "status"
+    value: "增量渲染中"
+    contains: " in progress - "
+  update-progress-detail:
+    prefix: "Update render of "
+    field: "event"
+    capture: "text"
+    contains: " in progress - "
+  tagged-update-progress:
+    prefix: "[dynmap] Update render of "
+    field: "status"
+    value: "增量渲染中"
+    contains: " in progress - "
+  tagged-update-progress-detail:
+    prefix: "[dynmap] Update render of "
+    field: "event"
+    capture: "text"
+    contains: " in progress - "
+  full-done:
+    prefix: "Full render of '"
+    field: "status"
+    value: "该世界的渲染完成"
+    suffix: "' finished."
+  full-done-detail:
+    prefix: "Full render of '"
+    field: "event"
+    capture: "text"
+    suffix: "' finished."
+  tagged-full-done:
+    prefix: "[dynmap] Full render of '"
+    field: "status"
+    value: "该世界的渲染完成"
+    suffix: "' finished."
+  tagged-full-done-detail:
+    prefix: "[dynmap] Full render of '"
+    field: "event"
+    capture: "text"
+    suffix: "' finished."
+  radius-done:
+    prefix: "Radius render of '"
+    field: "status"
+    value: "该世界的渲染完成"
+    suffix: "' finished."
+  radius-done-detail:
+    prefix: "Radius render of '"
+    field: "event"
+    capture: "text"
+    suffix: "' finished."
+  tagged-radius-done:
+    prefix: "[dynmap] Radius render of '"
+    field: "status"
+    value: "该世界的渲染完成"
+    suffix: "' finished."
+  tagged-radius-done-detail:
+    prefix: "[dynmap] Radius render of '"
+    field: "event"
+    capture: "text"
+    suffix: "' finished."
+  update-done:
+    prefix: "Update render of '"
+    field: "status"
+    value: "该世界的渲染完成"
+    suffix: "' finished."
+  update-done-detail:
+    prefix: "Update render of '"
+    field: "event"
+    capture: "text"
+    suffix: "' finished."
+  tagged-update-done:
+    prefix: "[dynmap] Update render of '"
+    field: "status"
+    value: "该世界的渲染完成"
+    suffix: "' finished."
+  tagged-update-done-detail:
+    prefix: "[dynmap] Update render of '"
+    field: "event"
+    capture: "text"
+    suffix: "' finished."
+commands:
+  read-stats:
+    text: "dynmap stats"
+  read-version:
+    text: "dynmap version"

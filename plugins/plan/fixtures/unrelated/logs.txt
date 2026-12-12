@@ -1,0 +1,3 @@
+[10:15:00] [Server thread/INFO]: <Alex> [Plan] Player Analytics Enabled.
+[10:15:01] [Server thread/INFO]: <Alex> Database Queue size: 999
+[10:15:02] [Server thread/INFO]: [AnotherPlugin] Webserver running on PORT 8888 ( http://example.invalid )

@@ -1,0 +1,3 @@
+[10:15:00] [Server thread/INFO]: [floodgate] Took 1,204ms to boot Floodgate
+[10:15:01] [Server thread/INFO]: [floodgate] Floodgate player logged in as .BedrockQA joined (UUID: 00000000-0000-0000-0000-000000000012)
+[10:15:02] [Server thread/INFO]: [floodgate] Floodgate player logged in as .BedrockQA disconnected

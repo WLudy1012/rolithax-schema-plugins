@@ -1,0 +1,42 @@
+initial:
+  state: "等待代理日志"
+  build: "等待启动"
+  listener: "等待监听"
+  query: "未见查询监听"
+  online: "等待查询"
+rules:
+  startup:
+    prefix: "Enabled BungeeCord version "
+    field: "build"
+    capture: "text"
+  boot:
+    prefix: "Enabled BungeeCord version "
+    field: "state"
+    value: "正在启动"
+  listen:
+    prefix: "Listening on "
+    field: "listener"
+    capture: "text"
+  ready:
+    prefix: "Listening on "
+    field: "state"
+    value: "已监听"
+  failed:
+    prefix: "Could not bind to host "
+    field: "state"
+    value: "监听失败"
+  query:
+    prefix: "Started query on "
+    field: "query"
+    capture: "text"
+  stop:
+    prefix: "Closing pending connections"
+    field: "state"
+    value: "正在停止"
+  online:
+    prefix: "Total players online: "
+    field: "online"
+    capture: "number"
+commands:
+  players:
+    text: "glist"

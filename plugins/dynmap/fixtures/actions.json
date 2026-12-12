@@ -1,0 +1,20 @@
+[
+  {
+    "actionId": "read-stats",
+    "expected": "dynmap stats"
+  },
+  {
+    "actionId": "read-stats",
+    "grant": false,
+    "expected": null
+  },
+  {
+    "actionId": "read-version",
+    "expected": "dynmap version"
+  },
+  {
+    "actionId": "read-version",
+    "grant": false,
+    "expected": null
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "actionId": "list-players",
+    "arguments": {},
+    "expected": "list"
+  },
+  {
+    "actionId": "list-players",
+    "arguments": {},
+    "grant": false,
+    "expected": null
+  },
+  {
+    "actionId": "list-players",
+    "arguments": {
+      "unexpected": "world"
+    },
+    "expected": null
+  }
+]

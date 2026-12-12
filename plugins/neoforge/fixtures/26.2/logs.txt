@@ -1,0 +1,1 @@
+[13:00:00] [modloading-worker-0/INFO]: NeoForge mod loading, version 26.2.0.75, for MC 26.2

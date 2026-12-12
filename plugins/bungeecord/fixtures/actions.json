@@ -1,0 +1,13 @@
+[
+  {
+    "actionId": "players",
+    "arguments": {},
+    "expected": "glist"
+  },
+  {
+    "actionId": "players",
+    "arguments": {},
+    "grant": false,
+    "expected": null
+  }
+]

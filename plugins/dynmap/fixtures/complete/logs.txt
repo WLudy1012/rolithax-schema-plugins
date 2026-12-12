@@ -1,0 +1,2 @@
+[17:30:00] [Server thread/INFO]: [dynmap] Radius render of map 'surface' of 'world' in progress - 8 tiles rendered (10.22 msec/tile, 9.31 msec per render)
+[17:30:01] [Server thread/INFO]: [dynmap] Radius render of 'world' finished.

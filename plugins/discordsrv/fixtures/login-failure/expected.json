@@ -1,0 +1,5 @@
+{
+  "gateway": "启动连接失败",
+  "forwarding": "等待转发日志",
+  "detail": "机器人令牌被 Discord 拒绝"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "rolithax.coreprotect",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "minecraft",
+  "engine": "yaml",
+  "name": "CoreProtect 方块审计",
+  "description": "查看指定玩家最近 15 分钟的方块放置与破坏记录。",
+  "authors": [
+    "Rolithax"
+  ],
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/coreprotect",
+  "icon": "panel-icon",
+  "assets": [
+    {
+      "id": "panel-icon",
+      "path": "assets/icon.png",
+      "mediaType": "image/png",
+      "size": 6674,
+      "sha256": "1df784ccd8e743a42e6d2bc5581a10fb17ad3aed13da8f7f410db106b032d057"
+    }
+  ],
+  "compatibility": {
+    "plugin": "CoreProtect",
+    "platforms": [
+      "Paper",
+      "Spigot"
+    ],
+    "versions": [
+      "24.0"
+    ],
+    "locales": [
+      "en"
+    ],
+    "verification": "upstream-format-fixture"
+  }
+}

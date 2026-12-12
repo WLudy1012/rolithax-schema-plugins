@@ -1,0 +1,12 @@
+<panel title="Dynmap 图块渲染">
+  <section id="renders" label="最近渲染事件" description="多个世界可以同时渲染，这里显示最后到达的事件。">
+    <status id="status" label="事件类型" field="status"/>
+    <text id="detail" label="世界或图块详情" field="event"/>
+  </section>
+  <section id="diagnostics" label="只读查询" description="缓存命中率来自最近一次统计命令。">
+    <text id="cache" label="缓存命中率" field="cache"/>
+    <text id="version" label="核心和插件版本" field="version"/>
+    <button id="query" label="查询渲染统计" action="read-stats" tone="primary"/>
+    <button id="query-version" label="查询版本" action="read-version"/>
+  </section>
+</panel>

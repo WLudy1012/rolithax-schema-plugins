@@ -1,0 +1,11 @@
+<panel title="spark 负载诊断">
+  <section id="load" label="CPU 使用率" description="依次显示最近 10 秒、1 分钟和 15 分钟的平均值。">
+    <status id="sample-status" label="查询状态" field="sample"/>
+    <text id="process" label="服务端进程" field="process-cpu"/>
+    <text id="system" label="整机" field="system-cpu"/>
+    <button id="query" label="查询 TPS 与 CPU" action="read-tps" tone="primary"/>
+  </section>
+  <section id="recent" label="最近 spark 输出" description="TPS 和刻耗时按原始回显显示。">
+    <list id="report" label="报告片段" field="recent-report"/>
+  </section>
+</panel>

@@ -1,0 +1,29 @@
+initial:
+  sample: "等待查询"
+  process-cpu: "—"
+  system-cpu: "—"
+  recent-report: ""
+rules:
+  report:
+    prefix: "[⚡] "
+    field: "recent-report"
+    operation: "append"
+    capture: "text"
+  received:
+    prefix: "[⚡] CPU usage from last "
+    field: "sample"
+    suffix: ":"
+    value: "已返回 CPU 采样"
+  process-cpu:
+    prefix: "[⚡]  "
+    field: "process-cpu"
+    suffix: "  (process)"
+    capture: "text"
+  system-cpu:
+    prefix: "[⚡]  "
+    field: "system-cpu"
+    suffix: "  (system)"
+    capture: "text"
+commands:
+  read-tps:
+    text: "spark tps"

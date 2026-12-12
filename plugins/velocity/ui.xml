@@ -1,0 +1,12 @@
+<panel title="Velocity 代理概览">
+  <section id="status" label="运行信息">
+    <status id="view-state" label="最近状态" field="state"/>
+    <text id="view-version" label="启动版本" field="version"/>
+    <text id="view-listener" label="最近监听地址" field="listener"/>
+    <metric id="view-online" label="代理在线总人数" field="online"/>
+    <list id="view-backend" label="最近后端连接" field="backend"/>
+  </section>
+  <section id="queries" label="控制台查询">
+    <button id="button-players" label="查询代理在线人数" action="players"/>
+  </section>
+</panel>

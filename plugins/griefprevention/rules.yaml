@@ -1,0 +1,59 @@
+initial:
+  startup: "等待 GriefPrevention 启动日志"
+  claim-count: "等待读取领地数据"
+  storage: "等待加载数据"
+  blocks: "等待查询"
+  remaining: "等待查询"
+  claims: ""
+  player-name: ""
+rules:
+  ready:
+    field: "startup"
+    prefix: "[GriefPrevention] Boot finished."
+    value: "已完成启动"
+  claim-count:
+    field: "claim-count"
+    prefix: "[GriefPrevention] "
+    suffix: " total claims loaded."
+    capture: "number"
+  storage:
+    field: "storage"
+    prefix: "[GriefPrevention] Finished loading data "
+    suffix: "."
+    capture: "text"
+  blocks:
+    field: "blocks"
+    suffix: " total."
+    contains: " blocks from play + "
+    capture: "text"
+    exclude: "<"
+  reset-remaining:
+    field: "remaining"
+    contains: " blocks from play + "
+    suffix: " total."
+    exclude: "<"
+    value: "等待已占用领地结算"
+  remaining:
+    field: "remaining"
+    prefix: "= "
+    suffix: " blocks left to spend"
+    capture: "number"
+  claims:
+    field: "claims"
+    suffix: " blocks)"
+    contains: ", z"
+    capture: "text"
+    operation: "append"
+    exclude: "<"
+  missing-player:
+    field: "blocks"
+    prefix: "No player by that name has logged in recently."
+    value: "没有找到最近登录的玩家"
+  missing-remaining:
+    field: "remaining"
+    prefix: "No player by that name has logged in recently."
+    value: "没有找到最近登录的玩家"
+commands:
+  query-claims:
+    text: "griefprevention:claimslist {player-name}"
+    inputs: "player-name:player"

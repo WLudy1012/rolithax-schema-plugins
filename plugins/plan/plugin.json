@@ -1,0 +1,36 @@
+{
+  "id": "rolithax.plan",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "minecraft",
+  "engine": "yaml",
+  "name": "Plan 玩家分析状态",
+  "description": "查看 Plan 启用情况、数据库工作状态与事务队列，确认 Web 服务是否已监听。",
+  "authors": [
+    "Rolithax"
+  ],
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/plan",
+  "icon": "panel-icon",
+  "assets": [
+    {
+      "id": "panel-icon",
+      "mediaType": "image/png",
+      "path": "assets/icon.png",
+      "size": 3856,
+      "sha256": "bfed94cea967878ac5d986175e4400000c15fb48879f3fcf747c9e24460de912"
+    }
+  ],
+  "compatibility": {
+    "platforms": [
+      "Plan for Bukkit"
+    ],
+    "versions": [
+      "5.9-SNAPSHOT"
+    ],
+    "locales": [
+      "en"
+    ],
+    "verification": "upstream-format-fixture"
+  }
+}

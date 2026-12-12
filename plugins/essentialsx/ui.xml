@@ -1,0 +1,12 @@
+<panel title="EssentialsX 经济与版本">
+  <section id="overview" label="服务端经济后端">
+    <status id="ess-version" label="EssentialsX 版本" field="version"/>
+    <text id="eco-provider" label="经济服务" field="economy-layer"/>
+    <button id="read-version" label="查询版本与经济服务" action="version"/>
+  </section>
+  <section id="lookup" label="玩家余额">
+    <field id="balance-player" label="玩家名" field="target" placeholder="例如 Alex"/>
+    <button id="find-balance" label="查看余额" action="balance" tone="primary"/>
+    <text id="last-balance" label="最近回显（玩家与金额）" field="balance"/>
+  </section>
+</panel>

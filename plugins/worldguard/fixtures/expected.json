@@ -1,0 +1,6 @@
+{
+  "version": "7.0.14+5f0aa12",
+  "region-result": "spawn-safe (type=cuboid, priority=10)",
+  "flags": "pvp: DENY",
+  "bounds": "(-16, -64, -16) -> (16, 320, 16)"
+}

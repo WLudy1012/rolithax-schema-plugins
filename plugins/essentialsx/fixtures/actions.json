@@ -1,0 +1,29 @@
+[
+  {
+    "actionId": "version",
+    "arguments": {},
+    "expected": "essentials:essentials version"
+  },
+  {
+    "actionId": "balance",
+    "arguments": {
+      "target": "Alex_01"
+    },
+    "expected": "essentials:balance Alex_01"
+  },
+  {
+    "actionId": "balance",
+    "arguments": {
+      "target": "Alex_01"
+    },
+    "grant": false,
+    "expected": null
+  },
+  {
+    "actionId": "balance",
+    "arguments": {
+      "target": "Alex Steve"
+    },
+    "expected": null
+  }
+]

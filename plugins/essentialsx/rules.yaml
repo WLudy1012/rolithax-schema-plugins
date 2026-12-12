@@ -1,0 +1,25 @@
+initial:
+  version: "等待查询"
+  economy-layer: "等待查询"
+  balance: "等待查询"
+  target: ""
+rules:
+  version:
+    prefix: "EssentialsX version: "
+    field: "version"
+    capture: "text"
+  economy-layer:
+    prefix: "Economy Layer: "
+    field: "economy-layer"
+    capture: "text"
+  balance:
+    prefix: "Balance of "
+    contains: ": "
+    field: "balance"
+    capture: "text"
+commands:
+  version:
+    text: "essentials:essentials version"
+  balance:
+    text: "essentials:balance {target}"
+    inputs: "target:player"

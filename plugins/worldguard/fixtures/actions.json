@@ -1,0 +1,40 @@
+[
+  {
+    "actionId": "version",
+    "arguments": {},
+    "expected": "wg version"
+  },
+  {
+    "actionId": "region-info",
+    "arguments": {
+      "world": "world_nether",
+      "region-name": "spawn-safe"
+    },
+    "expected": "region info -u -w world_nether spawn-safe"
+  },
+  {
+    "actionId": "region-info",
+    "arguments": {
+      "world": "world_nether",
+      "region-name": "spawn-safe"
+    },
+    "grant": false,
+    "expected": null
+  },
+  {
+    "actionId": "region-info",
+    "arguments": {
+      "world": "world_nether",
+      "region-name": "spawn;stop"
+    },
+    "expected": null
+  },
+  {
+    "actionId": "region-info",
+    "arguments": {
+      "world": "world -s",
+      "region-name": "spawn-safe"
+    },
+    "expected": null
+  }
+]
