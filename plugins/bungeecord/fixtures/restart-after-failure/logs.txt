@@ -1,0 +1,4 @@
+[10:22:10] [main/INFO]: Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.1-SNAPSHOT:fixture
+[10:22:11] [main/ERROR]: Could not bind to host /127.0.0.1:25565
+[10:22:20] [main/INFO]: Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.1-SNAPSHOT:fixture
+[10:22:21] [main/INFO]: Listening on /0.0.0.0:25565

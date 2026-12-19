@@ -11,6 +11,7 @@ initial:
   startup-duration: "—"
   startup-failure: "未发现启动故障"
   startup-advice: "暂无需要处理的启动建议。"
+  lifecycle: "等待服务端日志"
 rules:
   pulse-start:
     prefix: "Starting minecraft server version "
@@ -347,6 +348,53 @@ rules:
     field: "result"
     operation: "append"
     capture: "text"
+  pulse-oom-thread-lifecycle:
+    prefix: "Exception in thread "
+    contains: "OutOfMemoryError"
+    field: "lifecycle"
+    value: "运行异常"
+  pulse-oom-thread-stage:
+    prefix: "Exception in thread "
+    contains: "OutOfMemoryError"
+    field: "startup-stage"
+    value: "内存不足"
+  pulse-oom-thread-failure:
+    prefix: "Exception in thread "
+    contains: "OutOfMemoryError"
+    field: "startup-failure"
+    value: "Java 内存不足（OutOfMemoryError）"
+  pulse-oom-thread-timeline:
+    prefix: "Exception in thread "
+    contains: "OutOfMemoryError"
+    field: "startup-timeline"
+    operation: "append"
+    value: "✗ 内存不足"
+  pulse-oom-thread-advice:
+    prefix: "Exception in thread "
+    contains: "OutOfMemoryError"
+    field: "startup-advice"
+    value: "降低视图距离/在线人数，或为实例增加内存上限（-Xmx）后重启；同时检查是否有内存泄漏。"
+  pulse-oom-caused-lifecycle:
+    prefix: "Caused by: java.lang.OutOfMemoryError"
+    field: "lifecycle"
+    value: "运行异常"
+  pulse-oom-caused-stage:
+    prefix: "Caused by: java.lang.OutOfMemoryError"
+    field: "startup-stage"
+    value: "内存不足"
+  pulse-oom-caused-failure:
+    prefix: "Caused by: java.lang.OutOfMemoryError"
+    field: "startup-failure"
+    value: "Java 内存不足（OutOfMemoryError）"
+  pulse-oom-caused-timeline:
+    prefix: "Caused by: java.lang.OutOfMemoryError"
+    field: "startup-timeline"
+    operation: "append"
+    value: "✗ 内存不足"
+  pulse-oom-caused-advice:
+    prefix: "Caused by: java.lang.OutOfMemoryError"
+    field: "startup-advice"
+    value: "降低视图距离/在线人数，或为实例增加内存上限（-Xmx）后重启；同时检查是否有内存泄漏。"
 commands:
   info:
     text: "lp info"

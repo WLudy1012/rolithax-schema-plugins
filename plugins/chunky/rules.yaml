@@ -11,6 +11,7 @@ initial:
   startup-duration: "—"
   startup-failure: "未发现启动故障"
   startup-advice: "暂无需要处理的启动建议。"
+  lifecycle: "等待服务端日志"
 rules:
   pulse-start:
     prefix: "Starting minecraft server version "
@@ -397,8 +398,12 @@ rules:
     prefix: "[Chunky] 任务结束于 "
     field: "detail"
     capture: "text"
+  zh-stopped:
+    prefix: "[Chunky] 任务暂停于 "
+    field: "state"
+    value: "已停止（暂停或取消）"
   zh-paused:
-    prefix: "[Chunky] 任务暂停"
+    prefix: "[Chunky] 任务暂停了 "
     field: "state"
     value: "已暂停"
   zh-continued:
@@ -481,10 +486,6 @@ rules:
     prefix: "[Chunky] 您的主机提供商已将最大预生成的半径限制在 "
     field: "state"
     value: "启动被拒绝（半径超限）"
-  zh-start-limit-detail:
-    prefix: "[Chunky] 您的主机提供商已将最大预生成的半径限制在 "
-    field: "detail"
-    value: "主机限制了最大预生成半径；减小半径或联系主机提供商。"
   start-disk:
     prefix: "[Chunky] The server only has "
     field: "state"
@@ -497,10 +498,6 @@ rules:
     prefix: "[Chunky] 服务器仅剩余磁盘空间 "
     field: "state"
     value: "启动被拒绝（磁盘空间不足）"
-  zh-start-disk-detail:
-    prefix: "[Chunky] 服务器仅剩余磁盘空间 "
-    field: "detail"
-    value: "服务器剩余磁盘空间不足；清理空间或缩小半径后再启动。"
   start-confirm:
     prefix: "[Chunky] A task was already started for this world."
     field: "state"
@@ -509,14 +506,53 @@ rules:
     prefix: "[Chunky] A task was already started for this world."
     field: "detail"
     value: "该世界已有任务；日志提示需要确认继续或启动新任务，请按控制台提示操作。"
-  zh-start-confirm:
-    prefix: "[Chunky] 一个任务已经在此世界启动。"
-    field: "state"
-    value: "已有任务在运行"
-  zh-start-confirm-detail:
-    prefix: "[Chunky] 一个任务已经在此世界启动。"
-    field: "detail"
-    value: "该世界已有任务；日志提示需要确认继续或启动新任务，请按控制台提示操作。"
+  pulse-oom-thread-lifecycle:
+    prefix: "Exception in thread "
+    contains: "OutOfMemoryError"
+    field: "lifecycle"
+    value: "运行异常"
+  pulse-oom-thread-stage:
+    prefix: "Exception in thread "
+    contains: "OutOfMemoryError"
+    field: "startup-stage"
+    value: "内存不足"
+  pulse-oom-thread-failure:
+    prefix: "Exception in thread "
+    contains: "OutOfMemoryError"
+    field: "startup-failure"
+    value: "Java 内存不足（OutOfMemoryError）"
+  pulse-oom-thread-timeline:
+    prefix: "Exception in thread "
+    contains: "OutOfMemoryError"
+    field: "startup-timeline"
+    operation: "append"
+    value: "✗ 内存不足"
+  pulse-oom-thread-advice:
+    prefix: "Exception in thread "
+    contains: "OutOfMemoryError"
+    field: "startup-advice"
+    value: "降低视图距离/在线人数，或为实例增加内存上限（-Xmx）后重启；同时检查是否有内存泄漏。"
+  pulse-oom-caused-lifecycle:
+    prefix: "Caused by: java.lang.OutOfMemoryError"
+    field: "lifecycle"
+    value: "运行异常"
+  pulse-oom-caused-stage:
+    prefix: "Caused by: java.lang.OutOfMemoryError"
+    field: "startup-stage"
+    value: "内存不足"
+  pulse-oom-caused-failure:
+    prefix: "Caused by: java.lang.OutOfMemoryError"
+    field: "startup-failure"
+    value: "Java 内存不足（OutOfMemoryError）"
+  pulse-oom-caused-timeline:
+    prefix: "Caused by: java.lang.OutOfMemoryError"
+    field: "startup-timeline"
+    operation: "append"
+    value: "✗ 内存不足"
+  pulse-oom-caused-advice:
+    prefix: "Caused by: java.lang.OutOfMemoryError"
+    field: "startup-advice"
+    value: "降低视图距离/在线人数，或为实例增加内存上限（-Xmx）后重启；同时检查是否有内存泄漏。"
 commands:
   progress:
     text: "chunky progress"

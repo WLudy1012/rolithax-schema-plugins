@@ -27,8 +27,11 @@ rules:
   pulse-proxy-boot-timeline:
     prefix: "Enabled BungeeCord version "
     field: "startup-timeline"
-    operation: "append"
     value: "① 启用 BungeeCord"
+  pulse-proxy-boot-reset-failure:
+    prefix: "Enabled BungeeCord version "
+    field: "startup-failure"
+    value: "未发现启动故障"
   pulse-proxy-boot-advice:
     prefix: "Enabled BungeeCord version "
     field: "startup-advice"

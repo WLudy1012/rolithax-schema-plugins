@@ -100,8 +100,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "5b25ea40c866c5367f34a732e4096ab868726e914539e63afc92cabb9f50d537",
-            "size": 11928
+            "sha256": "0f582f062b3ba8378a111c9a1f5facb75d03f4445497a7732c92d91aebe3f625",
+            "size": 13672
           },
           {
             "path": "ui.xml",
@@ -140,8 +140,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "a9c4b1f601312e5e75ac4898a73af123c55729859c6f33fc6b8034b11f52d8d8",
-            "size": 12050
+            "sha256": "7528aea5f52a551f4d5f5b8e5f6d67a416c932f1abf402b0ab374bb78118e8af",
+            "size": 13831
           },
           {
             "path": "ui.xml",
@@ -181,8 +181,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "0ffea14046310b2a690ac3cecc6c15f44193f2558f11a8515a10ad857fc2ccb2",
-            "size": 17793
+            "sha256": "9d26a5331feb64303bcb20bc3cf18cf002b913df401f287c61711d402ef7fb66",
+            "size": 18916
           },
           {
             "path": "ui.xml",
@@ -257,8 +257,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "5b25ea40c866c5367f34a732e4096ab868726e914539e63afc92cabb9f50d537",
-            "size": 11928
+            "sha256": "0f582f062b3ba8378a111c9a1f5facb75d03f4445497a7732c92d91aebe3f625",
+            "size": 13672
           },
           {
             "path": "ui.xml",
@@ -309,8 +309,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "a9c4b1f601312e5e75ac4898a73af123c55729859c6f33fc6b8034b11f52d8d8",
-            "size": 12050
+            "sha256": "7528aea5f52a551f4d5f5b8e5f6d67a416c932f1abf402b0ab374bb78118e8af",
+            "size": 13831
           },
           {
             "path": "ui.xml",
@@ -362,8 +362,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "0ffea14046310b2a690ac3cecc6c15f44193f2558f11a8515a10ad857fc2ccb2",
-            "size": 17793
+            "sha256": "9d26a5331feb64303bcb20bc3cf18cf002b913df401f287c61711d402ef7fb66",
+            "size": 18916
           },
           {
             "path": "ui.xml",
@@ -408,8 +408,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "3795ad861d92829c06a56267744d2a69fc4608f26955133f2c3c551b77022f70",
-            "size": 11028
+            "sha256": "e1e25e10f606b44b13384423b95a3849fa08cd8c815519ee80440ac50cf21b35",
+            "size": 11110
           },
           {
             "path": "ui.xml",
@@ -467,8 +467,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "fd4a6a8e19497cd47a41ef308fc4d50cdf9c7fb75054f5aed83d6200b5b663e8",
-            "size": 3722
+            "sha256": "23b65eab47c8b7d0f3570c54b349fc6b36ef39d0ffdd3d9ef75d2415b7400063",
+            "size": 3838
           },
           {
             "path": "ui.xml",
@@ -527,8 +527,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "52f3aac1cf4d81f107896abb91e31fc12ae775ef005150c310d63fd339dcb978",
-            "size": 12809
+            "sha256": "146c610c0c700862d7fa64a32ae80b7a5415647f30cdaddb0961cf6cb98c99d0",
+            "size": 12891
           },
           {
             "path": "ui.xml",
@@ -587,8 +587,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "ef2c89e56726ad183a4b7f4cdec56903a7060a9fdf101c253d45c57b6106d128",
-            "size": 11651
+            "sha256": "5518975b4ae17d7218ca7c53d9c6b713514e6bcf90c60951ec69bf1629b83017",
+            "size": 11733
           },
           {
             "path": "ui.xml",
@@ -646,8 +646,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "c180ec9ff88d65ed9ce6adf33b6f46a59ccfa09d5844b9afb90723621d4dd2d6",
-            "size": 12674
+            "sha256": "6aa27e35a1b1984a80b21dbc29a102f3b3421941eef28c9937c203391e6323d7",
+            "size": 12719
           },
           {
             "path": "ui.xml",
@@ -704,8 +704,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "527c48421d732d1ef1a201f238756567c9a974cbc12f8186fc0f0eb5b0ec2a6c",
-            "size": 12269
+            "sha256": "08555ecb0d2c0f86a65645d3ca961504d0bf74ccd424141e57ccac81942bfadd",
+            "size": 12314
           },
           {
             "path": "ui.xml",
@@ -764,8 +764,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "649e643dc2b1e8cc735e665ca5e88f7b67a958797863f32988208e4abf3bdf2a",
-            "size": 13591
+            "sha256": "fa82628fadfec7082906f301cc0ca34e1ddd66da3eac82199b83c4ebba5e54b7",
+            "size": 13673
           },
           {
             "path": "ui.xml",
@@ -823,8 +823,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "b0127d3d718fb49d38147592e32177e775e2574b1c4b93630560b0f480b51fc9",
-            "size": 12368
+            "sha256": "2f9aacab5402d98f3eee720e023e2c5828b2985599d20dec0a77ff7fae5265c7",
+            "size": 12413
           },
           {
             "path": "ui.xml",
@@ -881,8 +881,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "32166177f308f9801bccfa63e5acc58946fcfc5edae114c4cb0f273880cb9e17",
-            "size": 12469
+            "sha256": "ea4dca854acd736fa116542866db982631b18db6b5be0c4ff7b7ac6f1c454f9f",
+            "size": 12514
           },
           {
             "path": "ui.xml",
@@ -940,8 +940,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "c7799c4afcaedde7d44ec17afde2f799c9475a5841b3a38da8a4375797e6e123",
-            "size": 3994
+            "sha256": "fd4dabff04e7abaaeb2e3a73153f1ee0b395295609842aa86ef02f3886fc6e19",
+            "size": 4103
           },
           {
             "path": "ui.xml",
@@ -999,8 +999,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "ceeba00f7d7863b544932d01d67a650b0f778cbaca7bb2b56202e8b16f42cc4a",
-            "size": 11959
+            "sha256": "27c61ebd29964878d52981153ee181d7671e8a2f19d8e4e6f33d1d515e7ffc71",
+            "size": 12041
           },
           {
             "path": "ui.xml",
@@ -1059,8 +1059,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "001727c8bcff14e0b8483e99c512565a47d061d80045546cd3d5096b3402ec92",
-            "size": 11782
+            "sha256": "a3afc2e0d9b4db1fb777bc3c425c3e3834c8bd840de878ae63b432a10f3c596e",
+            "size": 11864
           },
           {
             "path": "ui.xml",
@@ -1119,8 +1119,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "d4ff34af0bdfc325cf1e24d25f70566c63ad64120d40b205b136dd710c20bf6c",
-            "size": 12335
+            "sha256": "72e52e1b1d5041ccca9d499c48bd3259cfc43cbe19731612a72dc7326cb89683",
+            "size": 12480
           },
           {
             "path": "ui.xml",
@@ -1179,8 +1179,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "78e30524d214b2930537de5ab9c57849b3f899deb3629b69b634f82546bbcbea",
-            "size": 12682
+            "sha256": "6553d2207df5993f657ae02f47266059144b65a73175858d485a79a97ec09b98",
+            "size": 12764
           },
           {
             "path": "ui.xml",
@@ -1239,8 +1239,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "6c7c90d5bc55fe031d7d7d23fdcc16df8ac06e66bc3df972f0ee2ee22020e218",
-            "size": 12488
+            "sha256": "91b68af1430c810c665b7e65838b61ff873378d13e9506ee16aac5f0bd777621",
+            "size": 12570
           },
           {
             "path": "ui.xml",
@@ -1299,8 +1299,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "4d76511acf0e9f3be2beed7ecad7d602c8102df36b10860afafe69bcec6717b9",
-            "size": 16370
+            "sha256": "f9671d772b7cee13d57b6f296faa8fbd47f3c9dedbe149c86eca2b8821ce8e7f",
+            "size": 16452
           },
           {
             "path": "ui.xml",
@@ -1357,8 +1357,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "1485ba362f234f4151b9b8d361b60f84d81b9636b8cf1db2e56dee4b663c1a1e",
-            "size": 11927
+            "sha256": "438312a7633dc86a0b7f2e29e428eb783efcf46ef221e72d721030d5c465ee44",
+            "size": 12009
           },
           {
             "path": "ui.xml",
@@ -1415,8 +1415,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "218a0fa3e7b6d23493a90cf07c6d16d4ca46018ab07e4b44eabf342264b7799c",
-            "size": 12625
+            "sha256": "452d13bf611075c44258ab0ec19676c75c8ee0975d7fb5ae6b4fe655049542ce",
+            "size": 12707
           },
           {
             "path": "ui.xml",
@@ -1473,8 +1473,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "d5f93348bf7150d8774a448c658fd7cccfcc905957dcb81e750eaf84b2fcabdc",
-            "size": 14308
+            "sha256": "1008e0228345630186bcc35a89d635f49f53d0dbcc34e5b54c067bc2b6edeb44",
+            "size": 14390
           },
           {
             "path": "ui.xml",
@@ -1531,8 +1531,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "c085123447a827df84dd05e2b6de603667c7d9ab96effb080a1c229051132ccb",
-            "size": 12950
+            "sha256": "033af4b6cce6b66ad6bea1183e99defdab282dbefaa1fbbc0a0186f026701f36",
+            "size": 13032
           },
           {
             "path": "ui.xml",
@@ -1591,8 +1591,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "76a6a1d850abbb8f38b111efa246775c55c9dcbf965cd4f2882c1edeeee35811",
-            "size": 11701
+            "sha256": "54ac39b91eab8b0f57f21295d9832df4d5dc90dccfb56d48784b4c81fd35db4c",
+            "size": 11783
           },
           {
             "path": "ui.xml",
@@ -1656,8 +1656,8 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "rules.yaml",
-            "sha256": "3e4484f64e221cc8beaf494872081ed30b96890db313dc9ac2b57b172efd4655",
-            "size": 18494
+            "sha256": "3c96c2d05207eff8875f5fd98ee9f8283e67e5069a7c2c07742c91044c8bcd93",
+            "size": 18575
           },
           {
             "path": "ui.xml",

@@ -1,0 +1,1 @@
+[13:00:01] [Server thread/ERROR]: Caused by: java.lang.OutOfMemoryError: Java heap space

@@ -31,8 +31,11 @@ rules:
     prefix: "Booting up Velocity "
     suffix: "..."
     field: "startup-timeline"
-    operation: "append"
     value: "① 启动 Velocity"
+  pulse-proxy-boot-reset-failure:
+    prefix: "Booting up Velocity "
+    field: "startup-failure"
+    value: "未发现启动故障"
   pulse-proxy-boot-advice:
     prefix: "Booting up Velocity "
     suffix: "..."

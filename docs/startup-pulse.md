@@ -77,7 +77,7 @@
 ## 已知边界
 
 - 共同基线是 YAML 无条件规则：真实端口绑定失败链后续的 `Encountered an unexpected exception` / `Failed to start the minecraft server` 可能更新 `startup-failure` 与 `startup-advice` 的兜底文案；具体失败标记仍保留在 `startup-timeline`（如“✗ 端口绑定失败”）。需要“根因优先”时请使用 Server Pulse 的 `startup-root-cause` / `startup-root-advice`，或以控制台首个异常为准。
-- 共同基线在 `Starting minecraft server version` 重置本轮里程碑与耗时；BungeeCord/Velocity 的里程碑为追加式，重启后可能保留上一轮条目。
+- 共同基线在 `Starting minecraft server version` 重置本轮里程碑与耗时；BungeeCord/Velocity 在各自启动行也会重置本轮里程碑与故障字段（代理通常没有 `Done (Xs)` 耗时）。
 - 进度/阶段是服务端常见英文日志的近似检查点；自定义日志格式、翻译或代理包装层需单独补样本。
 
 ## 验证
@@ -85,4 +85,4 @@
 - 每个现有插件：`fixtures/startup-pulse/` 回放标准启动；核心服务端面板追加 `startup-eula/`、`startup-port/`，代理追加 `startup-bind-failure/`。
 - `plugins/server-pulse/`：正常启动、停止保存、EULA、端口冲突、OOM、未预期异常（含崩溃 UUID）与 `list` 动作授权/拒绝。
 - 官方源整体：`rolithax-schema-sdk check/test/pack`、`source-index --check`、`update_catalog.py --check`、`tools/verify.py`。
-- 所有样本为合成英文日志；其他语言、代理或改写日志的包装层需单独补样本，不宣称已对每个服务端版本真服验证。
+- 所有样本为合成日志（以英文为主，Chunky 含中文样本）；其他语言、代理或改写日志的包装层需单独补样本，不宣称已对每个服务端版本真服验证。

@@ -12,6 +12,7 @@ initial:
   startup-advice: "暂无需要处理的启动建议。"
   plan-error: ""
   plan-advice: "暂无需要处理的建议。"
+  lifecycle: "等待服务端日志"
 rules:
   pulse-start:
     prefix: "Starting minecraft server version "
@@ -226,23 +227,28 @@ rules:
     field: "startup-advice"
     value: "先确认没有重复启动的实例，再检查监听端口与进程占用；不要重复强行启动。"
   pulse-fail-oom:
-    prefix: "java.lang.OutOfMemoryError"
+    contains: "OutOfMemoryError"
+    exclude: ">"
     field: "lifecycle"
     value: "运行异常"
   pulse-fail-oom-stage:
-    prefix: "java.lang.OutOfMemoryError"
+    contains: "OutOfMemoryError"
+    exclude: ">"
     field: "startup-stage"
     value: "内存不足"
   pulse-fail-oom-reason:
-    prefix: "java.lang.OutOfMemoryError"
+    contains: "OutOfMemoryError"
+    exclude: ">"
     field: "startup-failure"
     value: "Java 内存不足（OutOfMemoryError）"
   pulse-fail-oom-advice:
-    prefix: "java.lang.OutOfMemoryError"
+    contains: "OutOfMemoryError"
+    exclude: ">"
     field: "startup-advice"
     value: "降低视图距离/在线人数，或为实例增加内存上限（-Xmx）后重启；同时检查是否有内存泄漏。"
   pulse-fail-oom-timeline:
-    prefix: "java.lang.OutOfMemoryError"
+    contains: "OutOfMemoryError"
+    exclude: ">"
     field: "startup-timeline"
     operation: "append"
     value: "✗ 内存不足"

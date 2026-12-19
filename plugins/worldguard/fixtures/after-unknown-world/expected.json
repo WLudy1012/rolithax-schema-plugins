@@ -1,6 +1,7 @@
 {
   "bounds": "",
   "flags": "",
+  "lifecycle": "等待服务端日志",
   "region-name": "",
   "region-result": "未找到该世界",
   "startup-advice": "暂无需要处理的启动建议。",

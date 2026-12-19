@@ -1,0 +1,14 @@
+{
+  "backend": "",
+  "lifecycle": "已监听",
+  "listener": "/127.0.0.1:25577",
+  "online": "等待查询",
+  "startup-advice": "代理已监听；可查询在线玩家或继续观察连接日志。",
+  "startup-duration": "—",
+  "startup-failure": "未发现启动故障",
+  "startup-progress": "100",
+  "startup-stage": "就绪",
+  "startup-timeline": "① 启动 Velocity\n✓ 代理已监听",
+  "state": "已监听",
+  "version": "3.4.0-SNAPSHOT (git-fixture)"
+}

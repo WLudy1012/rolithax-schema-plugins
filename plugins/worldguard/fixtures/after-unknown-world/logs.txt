@@ -1,4 +1,4 @@
 [12:00:00] [Server thread/INFO]: Region: spawn-safe (type=default, priority=10)
 [12:00:00] [Server thread/INFO]: Flags: pvp=deny, build=allow
 [12:00:00] [Server thread/INFO]: Bounds: (0, 0, 0) -> (100, 255, 100)
-[12:01:00] [Server thread/INFO]: Unknown world: 'missing_world'
+[12:01:00] [Server thread/INFO]: No world by that exact name found.

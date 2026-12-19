@@ -1,0 +1,12 @@
+{
+  "activity": "",
+  "lifecycle": "运行异常",
+  "online-players": "",
+  "player-summary": "等待查询",
+  "startup-advice": "降低视图距离/在线人数，或为实例增加内存上限（-Xmx）后重启；同时检查是否有内存泄漏。",
+  "startup-duration": "—",
+  "startup-failure": "Java 内存不足（OutOfMemoryError）",
+  "startup-progress": "0",
+  "startup-stage": "内存不足",
+  "startup-timeline": "✗ 内存不足"
+}
