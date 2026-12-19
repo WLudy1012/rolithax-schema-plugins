@@ -21,7 +21,7 @@
 | `Preparing start region for dimension ...` | 准备出生点 | 75% |
 | `Done (Xs)! For help, type "help"` | 就绪 | 100% |
 
-进度是阶段检查点的近似值，不是精确时间；启动耗时以 `Done (Xs)` 的值为准（称“服务端报告耗时”），未收到时显示 `—`。`All dimensions are saved` 只表示世界已保存，结论为“正在停止（世界已保存）”并等待进程退出，不会写成“已停止”。每次 `Starting minecraft server version` 会重置本轮启动状态。失败/停止信号会更新结论、故障指纹与建议，但不会伪造成功状态。
+进度是阶段检查点的近似值，不是精确时间；启动耗时以 `Done (Xs)` 的值为准（这是服务端自报耗时；旧版 Vanilla/Paper 可能只计 level 加载），未收到时显示 `—`。`All dimensions are saved` 只表示世界已保存，结论为“正在停止（世界已保存）”并等待进程退出，不会写成“已停止”。每次 `Starting minecraft server version` 会重置本轮启动状态。失败/停止信号会更新结论、故障指纹与建议，但不会伪造成功状态。体检结论 `verdict` 取值为等待启动 / 启动中 / 启动成功 / 需要处理 / 正在停止 / 正在停止（世界已保存）；只有宿主确认进程退出才应视为“已停止”。
 
 ## 安全边界
 

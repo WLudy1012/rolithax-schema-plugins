@@ -24,7 +24,7 @@
 
 设计要点：
 
-- **不伪造精确度**：进度只是明确检查点的近似值（10/20/35/55/75/100），耗时只来自服务端自己的 `Done (Xs)`（文案称“服务端报告耗时”：旧版 Vanilla/Paper 可能只计 level 加载）。
+- **不伪造精确度**：进度只是明确检查点的近似值（10/20/35/55/75/100），耗时只来自服务端自己的 `Done (Xs)`（界面称“启动耗时”，实际是服务端自报的 Done 耗时；旧版 Vanilla/Paper 可能只计 level 加载）。
 - **保存完成不等于进程退出**：`ThreadedAnvilChunkStorage: All dimensions are saved` 只把状态改为“正在停止（世界已保存）”，等待进程真正退出；不会因保存日志把失败状态“洗白”为已停止，也不会覆盖已有故障建议。
 - **每次启动重置本轮状态**：`Starting minecraft server version` 会重新开始启动里程碑、耗时与 Server Pulse 检查清单/环境快照，避免上一轮数据残留。
 - **已有状态不被覆盖**：统一规则插在现有规则**之前**；Fabric/Forge/NeoForge/Paper/Vanilla 已有的 `lifecycle`、加载器版本、失败详情等继续由原规则更新，保持旧测试与边界不变。
@@ -52,7 +52,7 @@
 
 在共同基线之上增加：
 
-- **体检结论**（`verdict`）：等待启动 / 启动中 / 启动成功 / 需要处理 / 正在停止 / 已停止。
+- **体检结论**（`verdict`）：等待启动 / 启动中 / 启动成功 / 需要处理 / 正在停止 / 正在停止（世界已保存）；只有宿主确认进程退出才应视为“已停止”。
 - **启动检查清单**：版本 → 配置与端口 → 世界加载 → 启动完成 → 故障排查，逐项 `☐/☑`，只勾选真正观察到的阶段。
 - **启动环境快照**：`startup-version`、`startup-listen`、`startup-world`、`startup-crash-id`（从 `Preparing crash report with UUID` 提取，便于定位崩溃报告）。
 - **根因优先**：`startup-root-cause` / `startup-root-advice` 保存具体故障线索（EULA、端口、OOM、Fabric 不兼容等）；`startup-failure` / `startup-advice` 是兜底通用指纹。真实端口失败链后续常跟 `Encountered an unexpected exception`、`Failed to start the minecraft server`，通用规则可能更新兜底字段，但**不会抹去根因线索与里程碑中的具体失败标记**。
