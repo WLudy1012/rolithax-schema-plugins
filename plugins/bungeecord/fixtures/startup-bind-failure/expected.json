@@ -1,0 +1,9 @@
+{
+  "lifecycle": "启动失败",
+  "startup-progress": "30",
+  "startup-stage": "端口绑定失败",
+  "startup-timeline": "① 启用 BungeeCord\n✗ 端口绑定失败",
+  "startup-duration": "—",
+  "startup-failure": "代理端口绑定失败",
+  "startup-advice": "检查 config.yml 的监听地址与端口是否被占用，或调整端口后重启。"
+}

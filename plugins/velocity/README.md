@@ -18,3 +18,7 @@
 - [在线人数查询](https://github.com/PaperMC/Velocity/blob/dev/3.0.0/proxy/src/main/java/com/velocitypowered/proxy/command/builtin/GlistCommand.java)
 - [英文资源](https://github.com/PaperMC/Velocity/blob/dev/3.0.0/proxy/src/main/resources/com/velocitypowered/proxy/l10n/messages.properties)
 - [终端布局](https://github.com/PaperMC/Velocity/blob/dev/3.0.0/proxy/src/main/resources/log4j2.xml)
+
+## 启动过程与故障导航
+
+面板顶部“启动过程”由代理日志驱动：显示生命周期、启动进度、启动阶段、启动里程碑、故障建议。进度是阶段检查点的近似值，未收到相应日志时保持等待；故障建议只是只读排查提示，不会自动修改配置或发送命令。

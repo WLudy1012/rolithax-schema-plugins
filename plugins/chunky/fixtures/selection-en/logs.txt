@@ -1,0 +1,2 @@
+[13:00:00] [Server thread/INFO]: [Chunky] World: world_nether
+[13:00:00] [Server thread/INFO]: [Chunky] Radius: 1000

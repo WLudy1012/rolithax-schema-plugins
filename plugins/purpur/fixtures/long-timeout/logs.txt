@@ -1,0 +1,2 @@
+[10:15:00] [Server thread/ERROR]: The server has stopped responding! This is (probably) not a Purpur bug.
+[10:15:02] [Server thread/ERROR]: Purpur version: 1.21.11-2568-abc1234 (MC: 1.21.11)

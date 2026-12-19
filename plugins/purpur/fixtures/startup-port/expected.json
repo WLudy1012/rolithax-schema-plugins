@@ -1,0 +1,9 @@
+{
+  "lifecycle": "启动失败",
+  "startup-progress": "10",
+  "startup-stage": "端口绑定失败",
+  "startup-timeline": "① 读取服务端版本\n✗ 端口绑定失败",
+  "startup-duration": "—",
+  "startup-failure": "端口可能已被另一个服务端占用",
+  "startup-advice": "先确认没有重复启动的实例，再检查监听端口与进程占用；不要重复强行启动。"
+}

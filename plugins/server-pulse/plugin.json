@@ -1,0 +1,43 @@
+{
+  "id": "rolithax.server-pulse",
+  "version": "1.0.0",
+  "sdkVersion": 3,
+  "server": "minecraft",
+  "engine": "yaml",
+  "name": "Server Pulse 启动体检",
+  "description": "统一查看启动进度、里程碑、检查清单、环境快照、故障建议与在线动态。",
+  "authors": [
+    "Rolithax"
+  ],
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/server-pulse",
+  "icon": "pulse-icon",
+  "assets": [
+    {
+      "id": "pulse-icon",
+      "mediaType": "image/png",
+      "path": "assets/icon.png",
+      "size": 1607,
+      "sha256": "53845b308979b1625baa69f552077fd10f90d1498e253c039fda1c8ffea41ec9"
+    }
+  ],
+  "compatibility": {
+    "platforms": [
+      "Paper",
+      "Spigot",
+      "Purpur",
+      "Vanilla",
+      "Fabric",
+      "Forge",
+      "NeoForge"
+    ],
+    "versions": [
+      "1.20.x",
+      "1.21.x"
+    ],
+    "locales": [
+      "en"
+    ],
+    "verification": "synthetic-fixture"
+  }
+}

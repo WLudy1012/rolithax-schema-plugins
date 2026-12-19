@@ -1,0 +1,14 @@
+{
+  "detail": "点击查询进度，读取已有预生成任务。",
+  "progress": "0",
+  "radius": "",
+  "selection": "",
+  "startup-advice": "暂无需要处理的启动建议。",
+  "startup-duration": "—",
+  "startup-failure": "未发现启动故障",
+  "startup-progress": "0",
+  "startup-stage": "等待启动日志",
+  "startup-timeline": "",
+  "state": "没有运行中的任务",
+  "world": ""
+}

@@ -1,6 +1,14 @@
 <panel title="Paper 运行概览">
+  <section id="startup-pulse" label="启动过程" description="由服务端日志驱动的启动阶段、耗时与故障提示；未收到相应日志时保持等待。">
+    <status id="pulse-lifecycle" label="服务端状态" field="lifecycle" tone="primary"/>
+    <progress id="pulse-progress" label="启动进度" field="startup-progress" unit="%"/>
+    <text id="pulse-stage" label="当前阶段" field="startup-stage"/>
+    <metric id="pulse-duration" label="启动耗时（秒）" field="startup-duration"/>
+    <list id="pulse-timeline" label="启动里程碑" field="startup-timeline"/>
+    <text id="pulse-failure" label="故障提示" field="startup-failure"/>
+    <text id="pulse-advice" label="处理建议" field="startup-advice"/>
+  </section>
   <section id="overview" label="服务器状态" description="状态来自最近接收到的日志；断流后请重新查询。">
-    <badge id="lifecycle-status" label="运行状态" field="lifecycle" tone="primary"/>
     <metric id="players-count" label="在线玩家" field="player-summary"/>
   </section>
   <section id="players" label="玩家">

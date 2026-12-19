@@ -1,0 +1,15 @@
+{
+  "database": "等待数据库日志或查询",
+  "plan-advice": "暂无需要处理的建议。",
+  "plan-error": "",
+  "plugin": "等待 Plan 启动日志",
+  "queue": "等待查询",
+  "startup-advice": "暂无需要处理的启动建议。",
+  "startup-duration": "—",
+  "startup-failure": "未发现启动故障",
+  "startup-progress": "0",
+  "startup-stage": "等待启动日志",
+  "startup-timeline": "",
+  "web-port": "本实例未监听",
+  "web-status": "由代理端提供 Web 服务"
+}

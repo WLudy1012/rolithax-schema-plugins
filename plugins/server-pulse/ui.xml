@@ -1,0 +1,44 @@
+<panel title="Server Pulse 启动体检">
+  <tabs id="pulse-tabs" label="视图">
+    <tab id="startup-tab" label="启动体检">
+      <section id="overview" label="启动结论" description="启动过程由实时服务端日志驱动；进度是阶段检查点的近似值。">
+        <image id="pulse-icon" label="Server Pulse 图标" asset="pulse-icon"/>
+        <status id="verdict" label="体检结论" field="verdict" tone="primary"/>
+        <status id="lifecycle" label="服务端状态" field="lifecycle"/>
+        <progress id="progress" label="启动进度" field="startup-progress" unit="%"/>
+        <text id="stage" label="当前阶段" field="startup-stage"/>
+        <metric id="duration" label="启动耗时（秒）" field="startup-duration"/>
+      </section>
+      <section id="environment" label="启动环境">
+        <text id="version" label="服务端版本" field="startup-version"/>
+        <text id="listen" label="监听地址" field="startup-listen"/>
+        <text id="world" label="加载世界" field="startup-world"/>
+        <text id="crash-id" label="最近崩溃报告 UUID" field="startup-crash-id" description="服务端写出崩溃报告时记录；未出现则保持 —。" />
+      </section>
+      <section id="timeline" label="启动里程碑">
+        <list id="timeline-list" label="已观察到的阶段" field="startup-timeline"/>
+      </section>
+      <expander id="checklist-expander" label="启动检查清单">
+        <text id="check-version" label="检查项 1：服务端版本" field="checklist-version"/>
+        <text id="check-config" label="检查项 2：配置与端口" field="checklist-config"/>
+        <text id="check-world" label="检查项 3：世界加载" field="checklist-world"/>
+        <text id="check-ready" label="检查项 4：启动完成" field="checklist-ready"/>
+        <text id="check-failure" label="检查项 5：故障排查" field="checklist-failure"/>
+      </expander>
+      <section id="diagnosis" label="故障与建议" description="优先显示具体根因线索；后续通用失败行可能覆盖兜底指纹，但不会抹去根因线索。建议只根据日志模式给出，不自动修改配置或执行恢复动作。">
+        <text id="root-cause" label="根因线索（具体故障）" field="startup-root-cause"/>
+        <text id="root-advice" label="根因建议" field="startup-root-advice"/>
+        <text id="failure" label="兜底故障指纹" field="startup-failure"/>
+        <text id="advice" label="兜底处理建议" field="startup-advice"/>
+      </section>
+    </tab>
+    <tab id="players-tab" label="在线与动态">
+      <section id="online" label="在线玩家">
+        <status id="online-summary" label="最近一次查询" field="online-summary"/>
+        <list id="online-names" label="玩家名单" field="online-players"/>
+        <button id="refresh" label="查询在线玩家" action="refresh-players" tone="primary"/>
+        <list id="activity" label="最近进出" field="activity"/>
+      </section>
+    </tab>
+  </tabs>
+</panel>

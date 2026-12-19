@@ -1,0 +1,2 @@
+[10:15:00] [Server thread/ERROR]: The server has not responded for 15 seconds! Creating thread dump
+[10:15:01] [Server thread/ERROR]: Server thread dump (Look for plugins here before reporting to Purpur!):

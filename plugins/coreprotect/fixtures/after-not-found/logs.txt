@@ -1,0 +1,4 @@
+[21:13:05] [Server thread/INFO]: ----- CoreProtect | Lookup Results -----
+[21:13:05] [Server thread/INFO]: 0.12/m ago + Alex placed stone.
+[21:13:05] [Server thread/INFO]: 1.51/m ago - Alex broke oak_planks.
+[21:14:00] [Server thread/INFO]: CoreProtect - User "Unknown" not found.

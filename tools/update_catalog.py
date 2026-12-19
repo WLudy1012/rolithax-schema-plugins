@@ -58,7 +58,7 @@ def catalog(readme):
             continue
         entry = plugin_entry(directory, manifest)
         old[identifier] = entry
-        if directory.name != "mcdr":
+        if directory.name not in ("mcdr", "server-pulse"):
             added.append(entry)
     value["plugins"] = list(old.values())
     table = ["| 面板 | 功能 | 格式样本 |", "| --- | --- | --- |"]

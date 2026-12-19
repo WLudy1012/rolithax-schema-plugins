@@ -14,8 +14,11 @@ https://github.com/WLudy1012/rolithax-schema-plugins
 | [LuckPerms](plugins/luckperms/README.md) | 插件信息、玩家与权限组、继承关系 | 5.4/5.5 主线默认英文格式 |
 | [Chunky](plugins/chunky/README.md) | 进度、暂停继续、世界与生成范围 | 1.4/1.5 主线英文及简体中文格式 |
 | [MCDR 文件工作区](plugins/mcdr/README.md) | 浏览 MCDR 配置目录与插件目录 | SDK 3 客户端及支持文件动作的 MSLX 插件 |
+| [Server Pulse 启动体检](plugins/server-pulse/README.md) | 启动进度、里程碑、检查清单、环境快照、故障建议与在线动态 | 1.20.x / 1.21.x 常见英文启动日志 |
 
-## SDK 3 社区常用面板
+所有面板均内置统一的“启动过程与故障导航”视图：生命周期、阶段、近似进度、启动里程碑、启动耗时（`Done (Xs)`）、故障指纹与只读处理建议；未收到日志时保持等待，不会自动修改配置或发送命令。详见 [启动过程监控与 Server Pulse 设计](docs/startup-pulse.md)。
+
+## SDK 3 扩展面板
 
 <!-- schema-panels:start -->
 | 面板 | 功能 | 格式样本 |
@@ -64,136 +67,136 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
 
 ```rolithax-schema-repository
 {
-  "schemaVersion": 1,
+  "description": "服务端运行、权限、世界、地图、网络代理和监控面板。",
   "id": "rolithax.official",
   "name": "Rolithax 官方插件源",
-  "description": "服务端运行、权限、世界、地图、网络代理和监控面板。",
   "plugins": [
     {
-      "id": "rolithax.paper-overview",
-      "version": "1.0.0",
-      "name": "Paper 运行概览",
-      "description": "启动状态、在线玩家与最近进出记录。",
-      "engine": "yaml",
-      "readme": "plugins/paper/README.md",
       "compatibility": {
+        "locales": [
+          "en"
+        ],
         "platforms": [
           "Paper",
           "Spigot"
         ],
+        "verification": "synthetic-fixture",
         "versions": [
           "1.20.x",
           "1.21.x"
-        ],
-        "locales": [
-          "en"
-        ],
-        "verification": "synthetic-fixture"
+        ]
       },
+      "description": "启动状态、在线玩家与最近进出记录。",
+      "engine": "yaml",
+      "id": "rolithax.paper-overview",
+      "name": "Paper 运行概览",
+      "readme": "plugins/paper/README.md",
       "source": {
-        "type": "files",
-        "path": "plugins/paper",
         "files": [
           {
             "path": "plugin.json",
-            "sha256": "e03b61bb22eca5c52958f156f39e902d6013b13b1a39ce75ab0948a40530644a",
+            "sha256": "2083640c9322d5c38abf02d33851e788e576f83a351be21074310f058ba95f41",
             "size": 437
           },
           {
             "path": "rules.yaml",
-            "sha256": "cb48f1d7bc1b2b9658c20da39d153ff0d4326f343aeb655719d9eda70d7fe805",
-            "size": 916
+            "sha256": "5b25ea40c866c5367f34a732e4096ab868726e914539e63afc92cabb9f50d537",
+            "size": 11928
           },
           {
             "path": "ui.xml",
-            "sha256": "11373c63af938295f9abe8750ebcb4ec7c91cc1fdc645e859d6feda51d038fb1",
-            "size": 655
+            "sha256": "42b2b5a7fc4255278f13a9abadeae9567fccc38e23e9b9f5a4a5b7630c4f6393",
+            "size": 1326
           }
-        ]
-      }
+        ],
+        "path": "plugins/paper",
+        "type": "files"
+      },
+      "version": "1.1.0"
     },
     {
-      "id": "rolithax.luckperms",
-      "version": "1.0.0",
-      "name": "LuckPerms 权限管理",
-      "description": "查看插件和玩家信息、查询权限组并管理继承关系。",
-      "engine": "yaml",
-      "readme": "plugins/luckperms/README.md",
       "compatibility": {
-        "plugin": "LuckPerms",
-        "versions": [
-          "5.4.x",
-          "5.5.x"
-        ],
         "locales": [
           "en"
         ],
-        "verification": "upstream-format-fixture"
+        "plugin": "LuckPerms",
+        "verification": "upstream-format-fixture",
+        "versions": [
+          "5.4.x",
+          "5.5.x"
+        ]
       },
+      "description": "查看插件和玩家信息、查询权限组并管理继承关系。",
+      "engine": "yaml",
+      "id": "rolithax.luckperms",
+      "name": "LuckPerms 权限管理",
+      "readme": "plugins/luckperms/README.md",
       "source": {
-        "type": "files",
-        "path": "plugins/luckperms",
         "files": [
           {
             "path": "plugin.json",
-            "sha256": "da9ea7c44e5ba3c3811ce1ea7e1376b3d7572e2088d8f365a81e321339f2e97f",
-            "size": 433
+            "sha256": "6aa957d606a72c59393294a2ea6f38c65887f8465b21a135046ea74c3003d367",
+            "size": 489
           },
           {
             "path": "rules.yaml",
-            "sha256": "9cf33df8c95a3e534df0c3e901563bdc5d459634a2bfe56b2cdd89d5c4913fcb",
-            "size": 1038
+            "sha256": "a9c4b1f601312e5e75ac4898a73af123c55729859c6f33fc6b8034b11f52d8d8",
+            "size": 12050
           },
           {
             "path": "ui.xml",
-            "sha256": "b61b05a36a6198c10830c8e5d1ad7dec20c8eba2104e5f335c77cbf834ad86b8",
-            "size": 1707
+            "sha256": "f6f21799be70bbf66430d08ec1092ce0bf3ce532fbdcc7b412540b0f49f1d2f4",
+            "size": 2467
           }
-        ]
-      }
+        ],
+        "path": "plugins/luckperms",
+        "type": "files"
+      },
+      "version": "1.1.0"
     },
     {
-      "id": "rolithax.chunky",
-      "version": "1.0.0",
-      "name": "Chunky 世界预生成",
-      "description": "查询中英文任务进度、暂停继续任务并配置生成范围。",
-      "engine": "yaml",
-      "readme": "plugins/chunky/README.md",
       "compatibility": {
-        "plugin": "Chunky",
-        "versions": [
-          "1.4.x",
-          "1.5.x"
-        ],
         "locales": [
           "en",
           "zh_CN"
         ],
-        "verification": "upstream-format-fixture"
+        "plugin": "Chunky",
+        "verification": "upstream-format-fixture",
+        "versions": [
+          "1.4.x",
+          "1.5.x"
+        ]
       },
+      "description": "查询中英文任务进度、暂停继续任务并配置生成范围。",
+      "engine": "yaml",
+      "id": "rolithax.chunky",
+      "name": "Chunky 世界预生成",
+      "readme": "plugins/chunky/README.md",
       "source": {
-        "type": "files",
-        "path": "plugins/chunky",
         "files": [
           {
             "path": "plugin.json",
-            "sha256": "32118ff5031c86d91a986e04f17fec9177856e39a4cd795b78288f02e6aefff4",
+            "sha256": "07d2add0a29891e8c47675f3f74c6837b20f2bb062483a65c2bd79849dbcb27f",
             "size": 445
           },
           {
             "path": "rules.yaml",
-            "sha256": "7b18e36ce83d52a55ab782f20f16a7ad5e246d8da725cd3dfe6ab679dfeffed5",
-            "size": 2740
+            "sha256": "0ffea14046310b2a690ac3cecc6c15f44193f2558f11a8515a10ad857fc2ccb2",
+            "size": 17793
           },
           {
             "path": "ui.xml",
-            "sha256": "d367599654c740f7d86bb85831d1c27f0ab9d310e9d02055e556812a93dc8c3e",
-            "size": 1637
+            "sha256": "cea3bf20152efeebb01b58e44cf7d1a4e09a240bd714be817c5580aee7d669cc",
+            "size": 2471
           }
-        ]
-      }
+        ],
+        "path": "plugins/chunky",
+        "type": "files"
+      },
+      "version": "1.1.0"
     }
-  ]
+  ],
+  "schemaVersion": 1
 }
 ```
 
@@ -249,24 +252,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
         "files": [
           {
             "path": "plugin.json",
-            "sha256": "e03b61bb22eca5c52958f156f39e902d6013b13b1a39ce75ab0948a40530644a",
+            "sha256": "2083640c9322d5c38abf02d33851e788e576f83a351be21074310f058ba95f41",
             "size": 437
           },
           {
             "path": "rules.yaml",
-            "sha256": "cb48f1d7bc1b2b9658c20da39d153ff0d4326f343aeb655719d9eda70d7fe805",
-            "size": 916
+            "sha256": "5b25ea40c866c5367f34a732e4096ab868726e914539e63afc92cabb9f50d537",
+            "size": 11928
           },
           {
             "path": "ui.xml",
-            "sha256": "11373c63af938295f9abe8750ebcb4ec7c91cc1fdc645e859d6feda51d038fb1",
-            "size": 655
+            "sha256": "42b2b5a7fc4255278f13a9abadeae9567fccc38e23e9b9f5a4a5b7630c4f6393",
+            "size": 1326
           }
         ],
         "path": "plugins/paper",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -301,24 +304,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
         "files": [
           {
             "path": "plugin.json",
-            "sha256": "da9ea7c44e5ba3c3811ce1ea7e1376b3d7572e2088d8f365a81e321339f2e97f",
-            "size": 433
+            "sha256": "6aa957d606a72c59393294a2ea6f38c65887f8465b21a135046ea74c3003d367",
+            "size": 489
           },
           {
             "path": "rules.yaml",
-            "sha256": "9cf33df8c95a3e534df0c3e901563bdc5d459634a2bfe56b2cdd89d5c4913fcb",
-            "size": 1038
+            "sha256": "a9c4b1f601312e5e75ac4898a73af123c55729859c6f33fc6b8034b11f52d8d8",
+            "size": 12050
           },
           {
             "path": "ui.xml",
-            "sha256": "b61b05a36a6198c10830c8e5d1ad7dec20c8eba2104e5f335c77cbf834ad86b8",
-            "size": 1707
+            "sha256": "f6f21799be70bbf66430d08ec1092ce0bf3ce532fbdcc7b412540b0f49f1d2f4",
+            "size": 2467
           }
         ],
         "path": "plugins/luckperms",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -354,24 +357,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
         "files": [
           {
             "path": "plugin.json",
-            "sha256": "32118ff5031c86d91a986e04f17fec9177856e39a4cd795b78288f02e6aefff4",
+            "sha256": "07d2add0a29891e8c47675f3f74c6837b20f2bb062483a65c2bd79849dbcb27f",
             "size": 445
           },
           {
             "path": "rules.yaml",
-            "sha256": "7b18e36ce83d52a55ab782f20f16a7ad5e246d8da725cd3dfe6ab679dfeffed5",
-            "size": 2740
+            "sha256": "0ffea14046310b2a690ac3cecc6c15f44193f2558f11a8515a10ad857fc2ccb2",
+            "size": 17793
           },
           {
             "path": "ui.xml",
-            "sha256": "d367599654c740f7d86bb85831d1c27f0ab9d310e9d02055e556812a93dc8c3e",
-            "size": 1637
+            "sha256": "cea3bf20152efeebb01b58e44cf7d1a4e09a240bd714be817c5580aee7d669cc",
+            "size": 2471
           }
         ],
         "path": "plugins/chunky",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -400,24 +403,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "1c71365c0898a90a8fba67b9e1152e26dd6166be72e66af557ab932292ea2a17",
+            "sha256": "34d47d115ad6fc819a5f915fd82632c55489c80d2b8bf337681b36045b40ce83",
             "size": 845
           },
           {
             "path": "rules.yaml",
-            "sha256": "b2dadf55f5c9721a264f0ba65cf71d335d52fe39c01e81055d7d7cd026f1ffa9",
-            "size": 9
+            "sha256": "3795ad861d92829c06a56267744d2a69fc4608f26955133f2c3c551b77022f70",
+            "size": 11028
           },
           {
             "path": "ui.xml",
-            "sha256": "d4adf17dd3fbf29b31a0af1e6dea2d0db4620ac5dd5c8cc1da3e2fbe5905b510",
-            "size": 339
+            "sha256": "fc95e0795532a9a8eb2db57b22fb5ba7025cd43974aa7f9badd66aa25bd23541",
+            "size": 1236
           }
         ],
         "path": "plugins/mcdr",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -459,24 +462,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "b763d926ab0d0644a3e803ccb740f125950535733ab4220dc5f08ed81a1b9440",
+            "sha256": "525470fc36dd34acf3613aee593fc7bb2d3c5609f077a2dfb84fe5018ef121a9",
             "size": 903
           },
           {
             "path": "rules.yaml",
-            "sha256": "c7b2ba7dfbf9e51c15435cf3a7c28ab7f5ca8c0c487ed2ed7cf823fbe5dcdf63",
-            "size": 894
+            "sha256": "fd4a6a8e19497cd47a41ef308fc4d50cdf9c7fb75054f5aed83d6200b5b663e8",
+            "size": 3722
           },
           {
             "path": "ui.xml",
-            "sha256": "e5db0efdab01a95175fd862d4fb669c682da4bb4e908ea2b237c2b39691d302a",
-            "size": 608
+            "sha256": "6e834161ff4b3ba801a7b471daf62b248b1ee17e92ae64ea643b1d601bc82971",
+            "size": 1365
           }
         ],
         "path": "plugins/bungeecord",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -519,24 +522,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "1d7f8a6ed81d062c3ef764a364b3d8b85f9949f2d2a5b1fc5fbebbfafc9e98dc",
+            "sha256": "595b8c97841e2405f83c2162d1512608069ec8fb70a23ae7dacc1cb74e85918b",
             "size": 891
           },
           {
             "path": "rules.yaml",
-            "sha256": "6bfc1d0c14859c96b22c8f5960d9e5fd1c95f4ccf734c92cbd29ed22e05a859a",
-            "size": 1059
+            "sha256": "52f3aac1cf4d81f107896abb91e31fc12ae775ef005150c310d63fd339dcb978",
+            "size": 12809
           },
           {
             "path": "ui.xml",
-            "sha256": "03b60ea5450f9c7abe7e0a479f04e2413fbfeaeb6492ce1c8b086f3ab4c52aaf",
-            "size": 635
+            "sha256": "ef5f61edd24805a88eac607912ee1460ed2f8100c926820ed287dc0bffcb17d6",
+            "size": 1395
           }
         ],
         "path": "plugins/coreprotect",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -579,24 +582,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "fbc39089f2b5679724f899f8122e24acd0b35278c0f4f254a6e860a42993cbc1",
+            "sha256": "5c48edb4aa2fa6dd0af964440bb1af00bbcaed2429f90cf1c612adcf63991f21",
             "size": 896
           },
           {
             "path": "rules.yaml",
-            "sha256": "4832b994f07c694d071e399be1629bbb8d2063ef12ae227009f730ac9983620a",
-            "size": 534
+            "sha256": "ef2c89e56726ad183a4b7f4cdec56903a7060a9fdf101c253d45c57b6106d128",
+            "size": 11651
           },
           {
             "path": "ui.xml",
-            "sha256": "da038efcfa0e64918be0c199554fc708c9343d54d41887c784299f11a0e5dabf",
-            "size": 677
+            "sha256": "186163523084d943233cecc4e05266d39e945fd93d886f772109212fcb047816",
+            "size": 1437
           }
         ],
         "path": "plugins/essentialsx",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -638,24 +641,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "28d811623714edac6d0913a4ab3db9e69418c4a1da323e020e93623e277a4942",
+            "sha256": "59725236855938697ca65acd67ac135c297eaff422a9f2c73c48b00ef0f867db",
             "size": 877
           },
           {
             "path": "rules.yaml",
-            "sha256": "23dd0ff8d537088082c07c9b87bb79abe813f24463ca638e08ea9d7321f6b92a",
-            "size": 1662
+            "sha256": "c180ec9ff88d65ed9ce6adf33b6f46a59ccfa09d5844b9afb90723621d4dd2d6",
+            "size": 12674
           },
           {
             "path": "ui.xml",
-            "sha256": "9adc3e43f20e298fc666ab49e4313596805ee6256e2279ff116e4d52ac2c8106",
-            "size": 838
+            "sha256": "6e40ddd7a815fdab5c45780229c66fe95f666fdc9f03d01dd977be3b5c32eb6b",
+            "size": 1525
           }
         ],
         "path": "plugins/fabric",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -696,24 +699,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "9005c6b3013c08cbe8a4bfd893c8958e93706a8f49594eed4f2bccd781281e7b",
+            "sha256": "37001ca4a4baab0f19adc858999528be80bf4c02c5cb7009fd2317cae9d77892",
             "size": 878
           },
           {
             "path": "rules.yaml",
-            "sha256": "dd0da76ad8b66cebf6257f64ecd18246ab678d75f103f2baec1d88095add5eea",
-            "size": 1257
+            "sha256": "527c48421d732d1ef1a201f238756567c9a974cbc12f8186fc0f0eb5b0ec2a6c",
+            "size": 12269
           },
           {
             "path": "ui.xml",
-            "sha256": "870f8f6c3b1dd1dc8a64b0259f8aa0b6546ead77b5b404b6b9bd26813bf1a8ad",
-            "size": 735
+            "sha256": "b2e2b70bd11db22ebc889e9c4a722aea38ce1ba51432b3cc1214cd35a7316920",
+            "size": 1428
           }
         ],
         "path": "plugins/forge",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -756,24 +759,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "a329c87800a575eb919f829ba2135fb0465454789bdfb9961e3671b89a1515fc",
+            "sha256": "e9d1ff5184193a12102d5ddc1fe5ccd7f06ff88edd4a9e8dfc492114f3a4d4ad",
             "size": 921
           },
           {
             "path": "rules.yaml",
-            "sha256": "34765cd3f4df560c2abf6fd3a12287583a61d5fba4a1dd2171b55b346660b4e7",
-            "size": 2579
+            "sha256": "649e643dc2b1e8cc735e665ca5e88f7b67a958797863f32988208e4abf3bdf2a",
+            "size": 13591
           },
           {
             "path": "ui.xml",
-            "sha256": "f7382b94f676ead4abf9a76550af589213f67f3cb47e171c8067c39aa66a7258",
-            "size": 647
+            "sha256": "243c7a6e134a547bc9c1ebbedd23bcb412616c5466253bc3c6ec63cb5e0eaf98",
+            "size": 1407
           }
         ],
         "path": "plugins/geyser",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -815,24 +818,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "e94fc9919339e8462a2cd75622aba403673c1e9d5dfaf6a0da54257f0521c5af",
+            "sha256": "bcd1bdacebf8ae098bfb76b552b28aed176906fbf85fa25c7a14c1f5f0b5c106",
             "size": 899
           },
           {
             "path": "rules.yaml",
-            "sha256": "eb5b21eb31375b3e6520782a65ee5c125086a84912a63c40a416aa65570d25f8",
-            "size": 1356
+            "sha256": "b0127d3d718fb49d38147592e32177e775e2574b1c4b93630560b0f480b51fc9",
+            "size": 12368
           },
           {
             "path": "ui.xml",
-            "sha256": "9e40dde6b99e5e0c8b9bedf26a60bbc1d640be4d7fc48bf2694c17cfa21113ee",
-            "size": 777
+            "sha256": "4c7ccce1506b58138b699fa332538ebcb6293f493243297e2f9ab63b25274a1e",
+            "size": 1470
           }
         ],
         "path": "plugins/neoforge",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -873,24 +876,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "15044ffd8d4bc5c9fef7a42f753653d666a6a641f306dda75a31fe8afbb64e8e",
+            "sha256": "b50faca418646a157f44b3493f842cee3aebaee0902ef56bf23b70995d08aaba",
             "size": 868
           },
           {
             "path": "rules.yaml",
-            "sha256": "414afe19d4521c4d995e3f6f96f5910a3772e69c7afa9307a3e118e5985ebebc",
-            "size": 1457
+            "sha256": "32166177f308f9801bccfa63e5acc58946fcfc5edae114c4cb0f273880cb9e17",
+            "size": 12469
           },
           {
             "path": "ui.xml",
-            "sha256": "7661d7cfc268943a03626dd2a057c04b552ac21d83fbbb4a93a05ac3efddd546",
-            "size": 960
+            "sha256": "fc235a9ef9fac605ca3cda94b8179fdb500c19efe2c350e4d2adc4543702f5e1",
+            "size": 1647
           }
         ],
         "path": "plugins/vanilla",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -932,24 +935,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "cc7534a49d0a47fe3f5271125e171135f33c72ce67b2737764fc0c332690f850",
+            "sha256": "2764343d57a852ca6f8256cd392c51d64f155620d23cda8c50f94a86c74ac8ba",
             "size": 894
           },
           {
             "path": "rules.yaml",
-            "sha256": "28ecbab28aea799f9299898fe1ce656aaa3446f13d2b7f1a2836fbe1741dfd5a",
-            "size": 1159
+            "sha256": "c7799c4afcaedde7d44ec17afde2f799c9475a5841b3a38da8a4375797e6e123",
+            "size": 3994
           },
           {
             "path": "ui.xml",
-            "sha256": "9ae2a7837c7d471913560eb7cfb1e27418891ac9c0acd85f051c247009476cc5",
-            "size": 607
+            "sha256": "00140ab1cadbe190fbe93f1baba99d38e0336f2e2c3d98c99eab9407d2cf5183",
+            "size": 1364
           }
         ],
         "path": "plugins/velocity",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -991,24 +994,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "49c8a536de78ed57d9324dd92bebfe7360c3ff74d3c43dbd237ca2bfe0575865",
+            "sha256": "8025a6b7f6679328b849b106483337f79cd09de347f1d535f044b278e76d5e18",
             "size": 888
           },
           {
             "path": "rules.yaml",
-            "sha256": "44f31958d1d8b14d7e79af68c6a7e1af3ba994f2732337d3d8d0e37d5d15c856",
-            "size": 948
+            "sha256": "ceeba00f7d7863b544932d01d67a650b0f778cbaca7bb2b56202e8b16f42cc4a",
+            "size": 11959
           },
           {
             "path": "ui.xml",
-            "sha256": "d348d271b65c8085d515b7cac190012e9a3c3fe996c3b0e8c93571fecc776a4a",
-            "size": 577
+            "sha256": "e6b4b62d71a555baae4b1076b4f67f3d1c4bbe3defbb04da66d04a179954cde3",
+            "size": 1337
           }
         ],
         "path": "plugins/viaversion",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -1051,24 +1054,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "3bdf6dc98dd1dc4473ea5891dc4ef2c318c1793e275aab642d5e233390e93178",
+            "sha256": "59da91be13c746a1a7d6688345b69b3ea98b59b387fdc79590027fe51a60c026",
             "size": 892
           },
           {
             "path": "rules.yaml",
-            "sha256": "9143182f9c959d517b83b228c40b4f3da21612aa909b86c4067f387295af1586",
-            "size": 770
+            "sha256": "001727c8bcff14e0b8483e99c512565a47d061d80045546cd3d5096b3402ec92",
+            "size": 11782
           },
           {
             "path": "ui.xml",
-            "sha256": "ac1830ff9562ea56752dd344292eba053be48c068f235a77906747593e9a8e70",
-            "size": 900
+            "sha256": "b199cf5f6778bf52af18575cb6d632e7d808e05b42008c904c3150c224eb5341",
+            "size": 1660
           }
         ],
         "path": "plugins/worldedit",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -1111,24 +1114,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "cbe22cda77b122f4159564760abe118dc65d495038b5fb9683d0f17e513ff4fd",
+            "sha256": "e05e6da6e7a83731e16d8b9dbd51828a82936d3aac3a7a73de599e8cf7647802",
             "size": 895
           },
           {
             "path": "rules.yaml",
-            "sha256": "6e7dc99bc22b51c8a33a128963b01341472178e686c7e85dcc716b771652b86b",
-            "size": 697
+            "sha256": "d4ff34af0bdfc325cf1e24d25f70566c63ad64120d40b205b136dd710c20bf6c",
+            "size": 12335
           },
           {
             "path": "ui.xml",
-            "sha256": "6f179f341d3ebf33cfcdfd27fc858a0cb41e77c8ffe4200373dd583dc064c096",
-            "size": 844
+            "sha256": "791d3078a53e3bd7498a5d4083f242153ec50311f03731548efd1fac90b34ab7",
+            "size": 1604
           }
         ],
         "path": "plugins/worldguard",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -1171,24 +1174,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "44575fc08d71c22680be3fef55e6c339069a71a13dd02ef092ecc219f5ce1072",
+            "sha256": "fd5c4bb645edf185302c3efb5b7001624b4adc6be7db109b8fe73ca5e33e0936",
             "size": 870
           },
           {
             "path": "rules.yaml",
-            "sha256": "cf6f47dd8d00176925874550edc973e079b6eb1bec200adc1463800dca8cb86f",
-            "size": 1670
+            "sha256": "78e30524d214b2930537de5ab9c57849b3f899deb3629b69b634f82546bbcbea",
+            "size": 12682
           },
           {
             "path": "ui.xml",
-            "sha256": "2bffa90b053f6a659ed14ae022b2d43d75252bb64021fae935c948fa41ca0bd6",
-            "size": 652
+            "sha256": "4bfe4fab864d8c6a545b2d97cbd208d99038d3cd39aa97fee935d125dbcd7988",
+            "size": 1412
           }
         ],
         "path": "plugins/bluemap",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -1231,24 +1234,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "16f8f7a4e0781ece6e86e341b8a504f598d48c3e87f2228f1ff53ebba1549908",
+            "sha256": "1abcfa688c939ec0520edc93348960486c08e6c042503718acdd4c864bccca3d",
             "size": 888
           },
           {
             "path": "rules.yaml",
-            "sha256": "c8ca34ced268ef24488ddf369f3993d6f29c4abcb195e753f2c51687d0f92373",
-            "size": 1476
+            "sha256": "6c7c90d5bc55fe031d7d7d23fdcc16df8ac06e66bc3df972f0ee2ee22020e218",
+            "size": 12488
           },
           {
             "path": "ui.xml",
-            "sha256": "e1e76f586336f9d85ee88c6061894ca09467f9c581f11bf8fc7f53e7c35ca958",
-            "size": 606
+            "sha256": "4cfd17187992caabcbb7199343a6377f49102710541742d1a29652786f06f138",
+            "size": 1366
           }
         ],
         "path": "plugins/discordsrv",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -1291,24 +1294,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "7a0615e69f33c0b1ad08db28d8bf15603de4b7b7b0eb2738f5e4ce347c2667bb",
+            "sha256": "f5daf62f485a737fbf650d0a44909ec8298b857849d47aa67a651ec944c0b2ed",
             "size": 886
           },
           {
             "path": "rules.yaml",
-            "sha256": "b0c71fefa45913001827925eedadb433187341bf418dc0badc866ada673a1b9b",
-            "size": 5358
+            "sha256": "4d76511acf0e9f3be2beed7ecad7d602c8102df36b10860afafe69bcec6717b9",
+            "size": 16370
           },
           {
             "path": "ui.xml",
-            "sha256": "d9f82f1d5c2b918cdd58675640a9eeb93be3ea8329aad19968c1b56f8ce10257",
-            "size": 745
+            "sha256": "59d36af2c581b1c3f7e59d4b57da21e2e19e2fd19e06f0a66f2d1189fd031a0e",
+            "size": 1505
           }
         ],
         "path": "plugins/dynmap",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -1316,7 +1319,7 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
       ],
       "compatibility": {
         "locales": [
-          "en_US"
+          "en"
         ],
         "platforms": [
           "Floodgate for Bukkit"
@@ -1349,24 +1352,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "8a1e75e5fdfdd23358f64f2fd050103059397a2fd81560134d2c6eedd458a5b2",
-            "size": 877
+            "sha256": "113753a5cd015574f7ab555733520f7fd7a66c38b3fa7accac3706c402bd95d9",
+            "size": 874
           },
           {
             "path": "rules.yaml",
-            "sha256": "274d7fb299447457e41077004e93ca280e38ad362b3d1a9c9e122457d99eadfb",
-            "size": 915
+            "sha256": "1485ba362f234f4151b9b8d361b60f84d81b9636b8cf1db2e56dee4b663c1a1e",
+            "size": 11927
           },
           {
             "path": "ui.xml",
-            "sha256": "17222616afcbac8ffca657e9abf0f9bd4eddf46be85b4c71aceea5c2757199a3",
-            "size": 456
+            "sha256": "ed6e9de7b67b9e951f0c21692e5142a1f9a96a69d7bec204ba9cdcbe2033e506",
+            "size": 1216
           }
         ],
         "path": "plugins/floodgate",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -1407,24 +1410,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "0605826c9bfcce7b07155ce81987e1fa2b6d13879d1f9319175a307ade38d3ea",
+            "sha256": "a2861eaf969c0e251c818706a9d0899a893f91d6fe3f311b1d2ff358fd2a7cce",
             "size": 917
           },
           {
             "path": "rules.yaml",
-            "sha256": "53192cdc2f7f6a58e65be99a2509fca130e4018530ccbf63cc3c35120857fce1",
-            "size": 1523
+            "sha256": "218a0fa3e7b6d23493a90cf07c6d16d4ca46018ab07e4b44eabf342264b7799c",
+            "size": 12625
           },
           {
             "path": "ui.xml",
-            "sha256": "7ff07d3b9805db202f32e005ce5c620c93781329fa9cb57aa00445c7f584c3a1",
-            "size": 808
+            "sha256": "92e90842134933ca1b737c398b88080253d8dd28dd4fc324f1b1b1c5c57fa6a5",
+            "size": 1568
           }
         ],
         "path": "plugins/griefprevention",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -1465,24 +1468,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "96a3268172ae791952e9f2d5a92bb1f01bddae0de104a7c2718692f6688f43fc",
+            "sha256": "3048b7be57249fa1830d4959ee1e295568bb745e83b9a785e4be8b1d35690b21",
             "size": 883
           },
           {
             "path": "rules.yaml",
-            "sha256": "459d76314a3198bc888ce9978b35acd771f4257c315906eadee99c8a892cd048",
-            "size": 1511
+            "sha256": "d5f93348bf7150d8774a448c658fd7cccfcc905957dcb81e750eaf84b2fcabdc",
+            "size": 14308
           },
           {
             "path": "ui.xml",
-            "sha256": "c2dbfa86fa6382adcdb9cd593c7c2019f62160597516de9e0ce8f4d8be11730a",
-            "size": 639
+            "sha256": "97a554272347588fb36819e116c8b3e4a5c3dce4477ea255cd8d46a019e39524",
+            "size": 1623
           }
         ],
         "path": "plugins/plan",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -1523,24 +1526,24 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "fe1571994f6765d59d5db6adef990b36bd579251d7ed68c1a1a030b1ce8bad0a",
+            "sha256": "85f2cff53d06fdf825f6f67fce78d6708d2185103666ee4ad4eef796b852c01b",
             "size": 870
           },
           {
             "path": "rules.yaml",
-            "sha256": "e467aa334387b37aa72d6f21f040d133394a8f7f357c0009dd26ccaa61d8bdeb",
-            "size": 486
+            "sha256": "c085123447a827df84dd05e2b6de603667c7d9ab96effb080a1c229051132ccb",
+            "size": 12950
           },
           {
             "path": "ui.xml",
-            "sha256": "cb3cacee62ade3e471cad739642221e1c364cf78cca74364807007a45e3440bc",
-            "size": 503
+            "sha256": "3bfe5e954ad304bff81f8d58396a5723398f198b000f3312148a5be79ea67718",
+            "size": 1448
           }
         ],
         "path": "plugins/purpur",
         "type": "files"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -1583,21 +1586,86 @@ CI 在每次提交时检查目录表与两个索引的元数据、文件摘要�
           },
           {
             "path": "plugin.json",
-            "sha256": "54e9225b488119b2d893def8de29277e2c2a34daf8e4f0647c0758726aa9a52c",
+            "sha256": "b58e7f973d3e51a7a89d60571095579ca4a4483fe8dbe9393225d7b9c9b7eb1b",
             "size": 865
           },
           {
             "path": "rules.yaml",
-            "sha256": "6f4aa54bfa453db798a3b3888f048f4116b36e106c3ee33bac3f3dcd40ad0563",
-            "size": 584
+            "sha256": "76a6a1d850abbb8f38b111efa246775c55c9dcbf965cd4f2882c1edeeee35811",
+            "size": 11701
           },
           {
             "path": "ui.xml",
-            "sha256": "358eebd91f32b677ad8c8676e877d43c28c50b6454be8d4ea92008ba451d6b16",
-            "size": 648
+            "sha256": "e880546de2952473f354a41981880b2ff37aecf4f2ae5346b3d5062d15eab725",
+            "size": 1408
           }
         ],
         "path": "plugins/spark",
+        "type": "files"
+      },
+      "version": "1.1.0"
+    },
+    {
+      "authors": [
+        "Rolithax"
+      ],
+      "compatibility": {
+        "locales": [
+          "en"
+        ],
+        "platforms": [
+          "Paper",
+          "Spigot",
+          "Purpur",
+          "Vanilla",
+          "Fabric",
+          "Forge",
+          "NeoForge"
+        ],
+        "verification": "synthetic-fixture",
+        "versions": [
+          "1.20.x",
+          "1.21.x"
+        ]
+      },
+      "description": "统一查看启动进度、里程碑、检查清单、环境快照、故障建议与在线动态。",
+      "engine": "yaml",
+      "homepage": "https://github.com/WLudy1012/rolithax-schema-plugins/tree/main/plugins/server-pulse",
+      "icon": {
+        "mediaType": "image/png",
+        "path": "plugins/server-pulse/assets/icon.png",
+        "sha256": "53845b308979b1625baa69f552077fd10f90d1498e253c039fda1c8ffea41ec9",
+        "size": 1607
+      },
+      "id": "rolithax.server-pulse",
+      "license": "AGPL-3.0-only",
+      "name": "Server Pulse 启动体检",
+      "readme": "plugins/server-pulse/README.md",
+      "sdkVersion": 3,
+      "source": {
+        "files": [
+          {
+            "path": "assets/icon.png",
+            "sha256": "53845b308979b1625baa69f552077fd10f90d1498e253c039fda1c8ffea41ec9",
+            "size": 1607
+          },
+          {
+            "path": "plugin.json",
+            "sha256": "93793f6369398301aa09bf3537c758a9446de7065a08f8d0f0095a289d711538",
+            "size": 991
+          },
+          {
+            "path": "rules.yaml",
+            "sha256": "3e4484f64e221cc8beaf494872081ed30b96890db313dc9ac2b57b172efd4655",
+            "size": 18494
+          },
+          {
+            "path": "ui.xml",
+            "sha256": "0e22621a3b3d396d415c534f0ac0d562be67ae09e70612495294f0ef8a6845bb",
+            "size": 3068
+          }
+        ],
+        "path": "plugins/server-pulse",
         "type": "files"
       },
       "version": "1.0.0"

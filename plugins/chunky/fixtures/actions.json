@@ -1,0 +1,65 @@
+[
+  {
+    "actionId": "progress",
+    "expected": "chunky progress"
+  },
+  {
+    "actionId": "selection",
+    "expected": "chunky selection"
+  },
+  {
+    "actionId": "pause",
+    "arguments": {
+      "world": "world_nether"
+    },
+    "expected": "chunky pause world_nether"
+  },
+  {
+    "actionId": "pause",
+    "arguments": {
+      "world": "bad world"
+    },
+    "expected": null
+  },
+  {
+    "actionId": "continue",
+    "arguments": {
+      "world": "minecraft:the_nether"
+    },
+    "expected": "chunky continue minecraft:the_nether"
+  },
+  {
+    "actionId": "set-world",
+    "arguments": {
+      "world": "world_nether"
+    },
+    "expected": "chunky world world_nether"
+  },
+  {
+    "actionId": "set-radius",
+    "arguments": {
+      "radius": "100"
+    },
+    "expected": "chunky radius 100"
+  },
+  {
+    "actionId": "set-radius",
+    "arguments": {
+      "radius": "99999999999"
+    },
+    "expected": null
+  },
+  {
+    "actionId": "use-border",
+    "expected": "chunky worldborder"
+  },
+  {
+    "actionId": "start",
+    "expected": "chunky start"
+  },
+  {
+    "actionId": "start",
+    "grant": false,
+    "expected": null
+  }
+]

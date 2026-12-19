@@ -17,3 +17,7 @@
 - [在线人数命令](https://github.com/SpigotMC/BungeeCord/blob/master/module/cmd-list/src/main/java/net/md_5/bungee/module/cmd/list/CommandList.java)
 - [英文资源](https://github.com/SpigotMC/BungeeCord/blob/master/proxy/src/main/resources/messages.properties)
 - [日志格式](https://github.com/SpigotMC/BungeeCord/blob/master/log/src/main/java/net/md_5/bungee/log/ConciseFormatter.java)
+
+## 启动过程与故障导航
+
+面板顶部“启动过程”由代理日志驱动：显示生命周期、启动进度、启动阶段、启动里程碑、故障建议。进度是阶段检查点的近似值，未收到相应日志时保持等待；故障建议只是只读排查提示，不会自动修改配置或发送命令。

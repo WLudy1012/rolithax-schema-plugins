@@ -1,0 +1,14 @@
+{
+  "diagnostic": "",
+  "lifecycle": "启动失败",
+  "loader": "等待 Fabric 启动信息",
+  "mod-count": "等待读取",
+  "player-summary": "等待查询",
+  "players": "",
+  "startup-advice": "查看控制台首个异常或崩溃报告，核对 Java 版本、端口、EULA 与最近安装的插件/模组。",
+  "startup-duration": "—",
+  "startup-failure": "服务端启动失败",
+  "startup-progress": "10",
+  "startup-stage": "启动失败",
+  "startup-timeline": "① 读取服务端版本\n✗ Fabric 模组不兼容\n✗ 启动失败"
+}

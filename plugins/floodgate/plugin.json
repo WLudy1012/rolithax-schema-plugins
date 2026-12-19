@@ -1,6 +1,6 @@
 {
   "id": "rolithax.floodgate",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "sdkVersion": 3,
   "server": "minecraft",
   "engine": "yaml",
@@ -29,7 +29,7 @@
       "2.2.5-SNAPSHOT"
     ],
     "locales": [
-      "en_US"
+      "en"
     ],
     "verification": "upstream-format-fixture"
   }

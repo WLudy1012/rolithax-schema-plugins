@@ -1,0 +1,15 @@
+{
+  "blocks": "没有找到最近登录的玩家",
+  "claim-count": "等待读取领地数据",
+  "claims": "",
+  "player-name": "",
+  "remaining": "没有找到最近登录的玩家",
+  "startup": "等待 GriefPrevention 启动日志",
+  "startup-advice": "暂无需要处理的启动建议。",
+  "startup-duration": "—",
+  "startup-failure": "未发现启动故障",
+  "startup-progress": "0",
+  "startup-stage": "等待启动日志",
+  "startup-timeline": "",
+  "storage": "等待加载数据"
+}

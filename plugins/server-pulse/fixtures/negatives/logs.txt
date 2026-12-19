@@ -1,0 +1,6 @@
+[13:00:00] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[13:00:01] [Server thread/INFO]: <Alex> You need to agree to the EULA in order to run the server. Go to eula.txt for more info.
+[13:00:02] [Server thread/INFO]: <Alex> **** FAILED TO BIND TO PORT!
+[13:00:03] [Server thread/INFO]: <Alex> java.lang.OutOfMemoryError: Java heap space
+[13:00:04] [Server thread/INFO]: <Alex> Failed to start FML: fake
+[13:00:05] [Server thread/INFO]: <Alex> A mod crashed on startup!

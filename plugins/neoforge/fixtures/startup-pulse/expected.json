@@ -1,0 +1,9 @@
+{
+  "lifecycle": "启动完成",
+  "startup-progress": "100",
+  "startup-stage": "就绪",
+  "startup-timeline": "① 读取服务端版本\n② 读取配置\n③ 绑定端口\n④ 加载世界\n⑤ 准备出生点\n✓ 启动完成",
+  "startup-duration": "1.234",
+  "startup-failure": "未发现启动故障",
+  "startup-advice": "启动已完成；可查询在线玩家或继续观察运行日志。"
+}

@@ -1,0 +1,2 @@
+[10:15:00] [Server thread/INFO]: [Plan] Error: Failed to start SQLite: database locked
+[10:15:01] [Server thread/INFO]: [Plan] Plugin Failed to Initialize Correctly.

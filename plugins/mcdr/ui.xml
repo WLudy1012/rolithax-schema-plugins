@@ -1,6 +1,16 @@
 <panel title="MCDR 文件工作区">
+  <section id="startup-pulse" label="启动过程" description="由服务端日志驱动的启动阶段、耗时与故障提示；未收到相应日志时保持等待。">
+    <status id="pulse-lifecycle" label="服务端状态" field="lifecycle" tone="primary"/>
+    <progress id="pulse-progress" label="启动进度" field="startup-progress" unit="%"/>
+    <text id="pulse-stage" label="当前阶段" field="startup-stage"/>
+    <metric id="pulse-duration" label="启动耗时（秒）" field="startup-duration"/>
+    <list id="pulse-timeline" label="启动里程碑" field="startup-timeline"/>
+    <text id="pulse-failure" label="故障提示" field="startup-failure"/>
+    <text id="pulse-advice" label="处理建议" field="startup-advice"/>
+  </section>
   <section id="workspace" label="文件">
     <image id="workspace-icon" label="MCDR 文件工作区图标" asset="mcdr-icon"/>
+    <text id="workspace-note" label="只读列出 MCDR 配置与插件目录；需要启用时授权，并在每次执行前确认。"/>
     <button id="browse-config" label="浏览配置" action="list-config"/>
     <button id="browse-plugins" label="浏览插件" action="list-plugins"/>
   </section>

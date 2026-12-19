@@ -1,0 +1,15 @@
+{
+  "database": "等待数据库日志或查询",
+  "plan-advice": "检查 Web 端口是否被占用或更换端口；修复后重启或执行 /plan reload。",
+  "plan-error": "Port 8804 is the port (8804) in use?",
+  "plugin": "等待 Plan 启动日志",
+  "queue": "等待查询",
+  "startup-advice": "暂无需要处理的启动建议。",
+  "startup-duration": "—",
+  "startup-failure": "未发现启动故障",
+  "startup-progress": "0",
+  "startup-stage": "等待启动日志",
+  "startup-timeline": "",
+  "web-port": "等待监听端口",
+  "web-status": "Web 服务启动失败（端口可能被占用）"
+}

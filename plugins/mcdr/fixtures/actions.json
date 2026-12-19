@@ -1,0 +1,23 @@
+[
+  {
+    "actionId": "list-config",
+    "expected": {
+      "kind": "file",
+      "operation": "list",
+      "root": "mcdr-config"
+    }
+  },
+  {
+    "actionId": "list-config",
+    "grant": false,
+    "expected": null
+  },
+  {
+    "actionId": "list-plugins",
+    "expected": {
+      "kind": "file",
+      "operation": "list",
+      "root": "mcdr-plugins"
+    }
+  }
+]

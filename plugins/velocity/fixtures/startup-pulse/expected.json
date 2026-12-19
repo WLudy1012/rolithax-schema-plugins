@@ -1,0 +1,9 @@
+{
+  "lifecycle": "已监听",
+  "startup-progress": "100",
+  "startup-stage": "就绪",
+  "startup-timeline": "① 启动 Velocity\n✓ 代理已监听",
+  "startup-duration": "—",
+  "startup-failure": "未发现启动故障",
+  "startup-advice": "代理已监听；可查询在线玩家或继续观察连接日志。"
+}

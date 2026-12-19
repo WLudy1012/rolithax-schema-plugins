@@ -1,0 +1,9 @@
+{
+  "lifecycle": "启动失败",
+  "startup-progress": "10",
+  "startup-stage": "等待 EULA 同意",
+  "startup-timeline": "① 读取服务端版本\n✗ 等待 EULA 同意",
+  "startup-duration": "—",
+  "startup-failure": "未同意 Minecraft EULA",
+  "startup-advice": "打开实例目录的 eula.txt，在符合 Mojang EULA 的前提下将 eula=true 后重启。"
+}

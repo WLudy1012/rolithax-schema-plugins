@@ -1,0 +1,12 @@
+{
+  "process-cpu": "—",
+  "recent-report": "TPS from last 5s, 10s, 1m, 5m, 15m:\n 19.82, 19.77, 19.90, 20.0, 20.0\nTick durations (min/med/95%ile/max ms) from last 10s, 1m:\n 12.8/23.2/46.1/71.8;  11.2/21.7/43.3/78.5",
+  "sample": "已返回 TPS 采样",
+  "startup-advice": "暂无需要处理的启动建议。",
+  "startup-duration": "—",
+  "startup-failure": "未发现启动故障",
+  "startup-progress": "0",
+  "startup-stage": "等待启动日志",
+  "startup-timeline": "",
+  "system-cpu": "—"
+}

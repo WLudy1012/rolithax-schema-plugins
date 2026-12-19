@@ -1,0 +1,11 @@
+{
+  "player-name": "",
+  "records": "",
+  "result": "数据库繁忙",
+  "startup-advice": "暂无需要处理的启动建议。",
+  "startup-duration": "—",
+  "startup-failure": "未发现启动故障",
+  "startup-progress": "0",
+  "startup-stage": "等待启动日志",
+  "startup-timeline": ""
+}

@@ -13,3 +13,7 @@
 - [GriefPrevention 启动、控制台命令与领地坐标](https://github.com/GriefPrevention/GriefPrevention/blob/16.18.4/src/main/java/me/ryanhamshire/GriefPrevention/GriefPrevention.java)
 - [领地数量与英文回显](https://github.com/GriefPrevention/GriefPrevention/blob/16.18.4/src/main/java/me/ryanhamshire/GriefPrevention/DataStore.java)
 - [claimslist 管理端文档](https://github.com/GriefPrevention/GriefPrevention-Docs/blob/master/administrators_guide.md)
+
+## 启动过程与故障导航
+
+面板顶部“启动过程”由服务端日志驱动：显示生命周期、启动进度、当前阶段、启动里程碑、启动耗时、故障指纹与处理建议。进度是阶段检查点的近似值（10/20/35/55/75/100），不是精确耗时；未收到相应日志时保持等待。故障建议只是只读排查提示，不会自动修改配置或发送命令。

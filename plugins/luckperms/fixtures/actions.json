@@ -1,0 +1,63 @@
+[
+  {
+    "actionId": "info",
+    "expected": "lp info"
+  },
+  {
+    "actionId": "list-groups",
+    "expected": "lp listgroups"
+  },
+  {
+    "actionId": "user-info",
+    "arguments": {
+      "target": "Alex"
+    },
+    "expected": "lp user Alex info"
+  },
+  {
+    "actionId": "user-info",
+    "arguments": {
+      "target": "Alex;op"
+    },
+    "expected": null
+  },
+  {
+    "actionId": "user-parents",
+    "arguments": {
+      "target": "Alex"
+    },
+    "expected": "lp user Alex parent info"
+  },
+  {
+    "actionId": "group-info",
+    "arguments": {
+      "group": "moderator"
+    },
+    "expected": "lp group moderator info"
+  },
+  {
+    "actionId": "add-parent",
+    "arguments": {
+      "target": "Alex",
+      "group": "moderator"
+    },
+    "expected": "lp user Alex parent add moderator"
+  },
+  {
+    "actionId": "remove-parent",
+    "arguments": {
+      "target": "Alex",
+      "group": "moderator"
+    },
+    "expected": "lp user Alex parent remove moderator"
+  },
+  {
+    "actionId": "add-parent",
+    "grant": false,
+    "arguments": {
+      "target": "Alex",
+      "group": "moderator"
+    },
+    "expected": null
+  }
+]

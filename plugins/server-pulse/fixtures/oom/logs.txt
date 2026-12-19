@@ -1,0 +1,2 @@
+[13:00:00] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[13:00:01] [Server thread/ERROR]: java.lang.OutOfMemoryError: Java heap space

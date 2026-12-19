@@ -4,7 +4,94 @@ initial:
   listener: "等待监听"
   query: "未见查询监听"
   online: "等待查询"
+  startup-progress: "0"
+  startup-stage: "等待启动日志"
+  startup-timeline: ""
+  startup-duration: "—"
+  startup-failure: "未发现启动故障"
+  startup-advice: "暂无需要处理的启动建议。"
+  lifecycle: "等待代理日志"
 rules:
+  pulse-proxy-boot:
+    prefix: "Enabled BungeeCord version "
+    field: "lifecycle"
+    value: "正在启动"
+  pulse-proxy-boot-stage:
+    prefix: "Enabled BungeeCord version "
+    field: "startup-stage"
+    value: "加载代理"
+  pulse-proxy-boot-progress:
+    prefix: "Enabled BungeeCord version "
+    field: "startup-progress"
+    value: "30"
+  pulse-proxy-boot-timeline:
+    prefix: "Enabled BungeeCord version "
+    field: "startup-timeline"
+    operation: "append"
+    value: "① 启用 BungeeCord"
+  pulse-proxy-boot-advice:
+    prefix: "Enabled BungeeCord version "
+    field: "startup-advice"
+    value: "代理启动中；等待监听端口就绪。"
+  pulse-proxy-listen:
+    prefix: "Listening on "
+    field: "lifecycle"
+    value: "已监听"
+  pulse-proxy-listen-stage:
+    prefix: "Listening on "
+    field: "startup-stage"
+    value: "就绪"
+  pulse-proxy-listen-progress:
+    prefix: "Listening on "
+    field: "startup-progress"
+    value: "100"
+  pulse-proxy-listen-timeline:
+    prefix: "Listening on "
+    field: "startup-timeline"
+    operation: "append"
+    value: "✓ 代理已监听"
+  pulse-proxy-listen-advice:
+    prefix: "Listening on "
+    field: "startup-advice"
+    value: "代理已监听；可查询在线玩家或继续观察连接日志。"
+  pulse-proxy-bind-fail:
+    prefix: "Could not bind to host "
+    field: "lifecycle"
+    value: "启动失败"
+  pulse-proxy-bind-fail-stage:
+    prefix: "Could not bind to host "
+    field: "startup-stage"
+    value: "端口绑定失败"
+  pulse-proxy-bind-fail-reason:
+    prefix: "Could not bind to host "
+    field: "startup-failure"
+    value: "代理端口绑定失败"
+  pulse-proxy-bind-fail-advice:
+    prefix: "Could not bind to host "
+    field: "startup-advice"
+    value: "检查 config.yml 的监听地址与端口是否被占用，或调整端口后重启。"
+  pulse-proxy-bind-fail-timeline:
+    prefix: "Could not bind to host "
+    field: "startup-timeline"
+    operation: "append"
+    value: "✗ 端口绑定失败"
+  pulse-proxy-stop:
+    prefix: "Closing pending connections"
+    field: "lifecycle"
+    value: "正在停止"
+  pulse-proxy-stop-stage:
+    prefix: "Closing pending connections"
+    field: "startup-stage"
+    value: "关闭连接并停止"
+  pulse-proxy-stop-timeline:
+    prefix: "Closing pending connections"
+    field: "startup-timeline"
+    operation: "append"
+    value: "⏹ 正在停止"
+  pulse-proxy-stop-advice:
+    prefix: "Closing pending connections"
+    field: "startup-advice"
+    value: "代理正在停止；等待连接关闭后再重启。"
   startup:
     prefix: "Enabled BungeeCord version "
     field: "build"

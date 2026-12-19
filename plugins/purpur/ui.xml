@@ -1,10 +1,21 @@
 <panel title="Purpur TPS 与卡顿诊断">
+  <section id="startup-pulse" label="启动过程" description="由服务端日志驱动的启动阶段、耗时与故障提示；未收到相应日志时保持等待。">
+    <status id="pulse-lifecycle" label="服务端状态" field="lifecycle" tone="primary"/>
+    <progress id="pulse-progress" label="启动进度" field="startup-progress" unit="%"/>
+    <text id="pulse-stage" label="当前阶段" field="startup-stage"/>
+    <metric id="pulse-duration" label="启动耗时（秒）" field="startup-duration"/>
+    <list id="pulse-timeline" label="启动里程碑" field="startup-timeline"/>
+    <text id="pulse-failure" label="故障提示" field="startup-failure"/>
+    <text id="pulse-advice" label="处理建议" field="startup-advice"/>
+  </section>
   <section id="ticks" label="最近的 TPS">
     <text id="tps-values" label="5 秒 / 1 分钟 / 5 分钟 / 15 分钟" field="tps" />
     <button id="request-tps" label="查询 TPS" action="query-tps" tone="primary" />
   </section>
   <section id="watchdog" label="卡顿诊断">
     <status id="watchdog-state" label="监视器" field="watchdog-status" />
-    <text id="build" label="监视器报告的版本" field="watchdog-version" />
+    <metric id="watchdog-seconds" label="无响应秒数" field="watchdog-stall-seconds" />
+    <text id="watchdog-version-value" label="监视器报告的版本" field="watchdog-version" />
+    <text id="watchdog-tip" label="处理建议" field="watchdog-advice" />
   </section>
 </panel>
