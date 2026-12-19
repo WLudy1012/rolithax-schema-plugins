@@ -74,6 +74,12 @@
 3. **阶段耗时**：当前日志只提供总启动耗时；若未来宿主提供结构化时间戳或引擎增加持续时间字段，可展示各阶段耗时与慢因排行。
 4. **版本预检**：可对明确依赖的插件声明 `preflight`，但精确版本字符串易随升级阻断启用，因此本轮不强行绑定版本；交由管理员按需配置。
 
+## 已知边界
+
+- 共同基线是 YAML 无条件规则：真实端口绑定失败链后续的 `Encountered an unexpected exception` / `Failed to start the minecraft server` 可能更新 `startup-failure` 与 `startup-advice` 的兜底文案；具体失败标记仍保留在 `startup-timeline`（如“✗ 端口绑定失败”）。需要“根因优先”时请使用 Server Pulse 的 `startup-root-cause` / `startup-root-advice`，或以控制台首个异常为准。
+- 共同基线在 `Starting minecraft server version` 重置本轮里程碑与耗时；BungeeCord/Velocity 的里程碑为追加式，重启后可能保留上一轮条目。
+- 进度/阶段是服务端常见英文日志的近似检查点；自定义日志格式、翻译或代理包装层需单独补样本。
+
 ## 验证
 
 - 每个现有插件：`fixtures/startup-pulse/` 回放标准启动；核心服务端面板追加 `startup-eula/`、`startup-port/`，代理追加 `startup-bind-failure/`。
