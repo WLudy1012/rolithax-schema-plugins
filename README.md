@@ -46,19 +46,21 @@ https://github.com/WLudy1012/rolithax-schema-plugins
 
 ## 开发
 
-使用 [Rolithax Schema SDK](https://github.com/WLudy1012/rolithax-console-sdk) 和 [独立模板](https://github.com/WLudy1012/rolithax-console-plugin-template)。配置 `ROLITHAX_SCHEMA_CLI` 后：
+使用 [Rolithax Schema SDK](https://github.com/WLudy1012/rolithax-console-sdk) 0.1.0 和 [独立模板](https://github.com/WLudy1012/rolithax-console-plugin-template)。安装 SDK 并配置 `ROLITHAX_SCHEMA_CLI` 后：
 
 ```sh
-python ../rolithax-console-sdk/rolithax_schema_sdk.py validate plugins/chunky
-python ../rolithax-console-sdk/rolithax_schema_sdk.py replay plugins/chunky plugins/chunky/fixtures/1.5.66-en.log plugins/chunky/fixtures/expected.json
+rolithax-schema-sdk check plugins/chunky
+rolithax-schema-sdk replay plugins/chunky plugins/chunky/fixtures/1.5.66-en.log plugins/chunky/fixtures/expected.json
 python tools/update_catalog.py
-python ../rolithax-console-sdk/rolithax_schema_sdk.py source-index .
-python ../rolithax-console-sdk/rolithax_schema_sdk.py source-index . --check
+rolithax-schema-sdk source-index .
+rolithax-schema-sdk source-index . --check
 ```
+
+`source-index` 是插件源元数据、文件摘要/大小与 V2 图标的权威校验；它会同时校验并更新 README 中所有 V1/V2 围栏（两版并存时旧围栏也必须保持最新）。V1 仅保留给 SDK 1/2 旧客户端，V2 为当前目录，二者都指向同一批本地插件时需保持 id、版本和引擎一致。
 
 当前面板均为可直接下载打包的 YAML 插件。未来加入 Lua 面板时，提供已上传的 ZIP 地址、SHA-256 和字节数。ZIP 保存 `business.lua` 源码及定义，客户端负责安装校验。
 
-CI 在每次提交时检查两个索引的元数据、文件摘要和大小，并使用固定的 Launcher 与 SDK 提交运行原生回放、动作检查和打包。仓库变量 `ROLITHAX_RUNTIME_REF` 和 `ROLITHAX_SDK_REF` 可覆盖这两个提交。
+CI 在每次提交时检查目录表与两个索引的元数据、文件摘要和大小，并使用固定的 Launcher 与 SDK 提交运行原生回放、动作断言和打包。仓库变量 `ROLITHAX_RUNTIME_REF` 和 `ROLITHAX_SDK_REF` 可覆盖这两个提交。
 
 ```rolithax-schema-repository
 {

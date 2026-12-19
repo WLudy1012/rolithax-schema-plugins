@@ -2,6 +2,7 @@ from pathlib import Path
 import sys
 import json
 import os
+import re
 import subprocess
 
 sys.path.insert(0, str(Path(sys.argv[1]).resolve()))
@@ -16,6 +17,16 @@ def run(*args):
 
 
 run("source-index", root, "--check")
+readme = (root / "README.md").read_text(encoding="utf-8")
+def fence(name):
+    found = re.search(rf"^```{name}\s*\n(.*?)^```\s*$", readme, re.S | re.M)
+    if not found:
+        raise SystemExit(f"Missing {name} catalog")
+    return json.loads(found.group(1))
+legacy = {p["id"]: (p["version"], p["engine"]) for p in fence("rolithax-schema-repository")["plugins"]}
+modern = {p["id"]: (p["version"], p["engine"]) for p in fence("rolithax-schema-repository-v2")["plugins"]}
+if any(modern.get(pid) != identity for pid, identity in legacy.items()):
+    raise SystemExit("V2 catalog must retain every V1 plugin with the same version and engine")
 count = 0
 actions = 0
 features = set(run("doctor").get("features", []))
@@ -26,26 +37,9 @@ for directory in sorted((root / "plugins").iterdir()):
         count += len(tested["passed"])
         cases = directory / "fixtures/actions.json"
         if cases.is_file():
-            if "actions" in tested:
-                actions += tested["actions"]
-            else:
-                # Use the same native action protocol when the pinned SDK predates test-actions.
-                _, _, source = sdk.validate(directory)
-                for case in json.loads(cases.read_text(encoding="utf-8")):
-                    action = case["actionId"]
-                    if action in metadata.get("actions", {}):
-                        operation = "prepareAction"
-                    elif action in metadata["commands"]:
-                        operation = "command"
-                    else:
-                        raise SystemExit(f"{directory.name}: unknown action {action}")
-                    snapshot, result = sdk.native([
-                        {"op": "reload", "source": source, "allowedCommands": [action] if case.get("grant", True) else []},
-                        {"op": operation, "actionId": action, "expectedRevision": 1, "arguments": case.get("arguments", {})},
-                    ])
-                    if snapshot["packageRevision"] != 1 or result != case["expected"]:
-                        raise SystemExit(f"{directory.name}: action fixture failed: {case}")
-                    actions += 1
+            if "actions" not in tested:
+                raise SystemExit(f"{directory.name}: SDK did not run fixtures/actions.json; upgrade ROLITHAX_SDK_REF")
+            actions += tested["actions"]
     raw = directory / "samples/raw-console.log"
     if "logs.extended-headers" in features and raw.is_file():
         expected = raw.with_name("raw-console-expected.json")

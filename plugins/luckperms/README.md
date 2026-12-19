@@ -14,5 +14,5 @@
 fixtures 按上述格式构造，并非运行各个版本导出的真实日志。5.4.x / 5.5.x 为相同格式的兼容目标，已回放的是列出的 tag 快照与当前源码格式；未经逐个构建实测，不宣称覆盖每一个定制发行版。Bukkit 命令前缀为 lp，其他平台的 lpb/lpv 等别名未在本面板暴露。
 
 ```sh
-python path/to/rolithax_schema_sdk.py replay . fixtures/5.5.91-en.log fixtures/5.5.91-expected.json
+rolithax-schema-sdk replay . fixtures/5.5.91-en.log fixtures/5.5.91-expected.json
 ```

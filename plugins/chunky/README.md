@@ -14,6 +14,6 @@ Chunky progress 返回全部任务；当前概览显示最后收到进度的世�
 fixtures 是根据固定 commit 的语言表构造的日志，覆盖 1.4、1.5 的稳定任务消息及当前中英文消息。主线中间版本只要保持相同格式即可兼容；这不是逐个版本或各平台实服认证。若更换自定义翻译或消息前缀，应提交脱敏样本补充规则。
 
 ```sh
-python path/to/rolithax_schema_sdk.py replay . fixtures/1.5.66-en.log fixtures/expected.json
-python path/to/rolithax_schema_sdk.py replay . fixtures/zh-CN.log fixtures/expected.json
+rolithax-schema-sdk replay . fixtures/1.5.66-en.log fixtures/expected.json
+rolithax-schema-sdk replay . fixtures/zh-CN.log fixtures/expected.json
 ```
